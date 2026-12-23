@@ -1,0 +1,15 @@
+kind,year,quarter,status,path,bytes,sha256,url
+fanaf_yearbook,2007,,ok,fanaf_yearbook_2007.pdf,2077631,5b75f5ea9229099b9bdc9fd1260b90d8aa4d0ae57852a3cb705e2d990aa51a67,https://fanaf.org/article_ressources/file/annuaire-societes_membres_FANAF_2007.pdf
+fanaf_yearbook,2009,,ok,fanaf_yearbook_2009.pdf,3130760,d5b7a62418eadd9800b8e5ab646df57035dd46cbd6d3f77c03d9a3738cc9b8af,https://fanaf.org/article_ressources/file/annuaire_fanaf_2009_18eme_edition.pdf
+fanaf_yearbook,2010,,ok,fanaf_yearbook_2010.pdf,1974234,c18d45615930f8ed28143e0581bc662959515fbce9a0ecae2f3d15802221930b,https://fanaf.org/article_ressources/file/annuaire_fanaf_2010_19eme_edition.pdf
+fanaf_yearbook,2011,,ok,fanaf_yearbook_2011.pdf,2028057,0c1805c7b08b5ea979d231413a990c99997766e64473f626e0060dc3684d1baf,https://fanaf.org/article_ressources/file/annuaire_fanaf_2011.pdf
+fanaf_yearbook,2012,,ok,fanaf_yearbook_2012.pdf,2095977,53546a9fedba7e51cf6cc7fef679e8ca64c1dfd7da7feef3251aca1c3cd2deeb,https://fanaf.org/article_ressources/file/annuaire_fanaf_donnees-2012.pdf
+fanaf_yearbook,2013,,ok,fanaf_yearbook_2013.pdf,3256316,f170f688c0b28f7ae70eab60a369549dd70d4395d2c05cd95bdff44614fce903,https://fanaf.org/article_ressources/file/ANNUAIRE_FANAF_2015.pdf
+fanaf_yearbook,2014,,ok,fanaf_yearbook_2014.pdf,2061831,2898117951146507d7cc36cd31bdefe271134cf7afb7952d2a74a404596781a1,https://fanaf.org/article_ressources/file/2016_annuaire-fanaf.pdf
+fanaf_yearbook,2015,,ok,fanaf_yearbook_2015.pdf,6595178,adee14d1316bc47b7094fe3a7e9a56576c3e1aa056ccfa49b5ba99b71bd68727,https://fanaf.org/article_ressources/file/annuaire_fanaf_2017_ok.pdf
+fanaf_yearbook,2017,,ok,fanaf_yearbook_2017.pdf,4518972,a592cb7120f7ebb82e20e637eda4376c08adecf92d6cd387b9885ab15e2f2693,https://fanaf.org/article_ressources/file/Documents%20fanaf%202019/ANNUAIRE_FANAF_2017_26e_Edition.pdf
+fanaf_yearbook,2018,,ok,fanaf_yearbook_2018.pdf,6539166,26748e742e10e4e7db81d3ebbb44e359dbba250e683f861520b7b8e8f335ece7,https://fanaf.org/article_ressources/file/2020_ANNUAIRE_FANAF_2018_27e_Edition.pdf
+fanaf_yearbook,2021,,ok,fanaf_yearbook_2021.pdf,2119811,87455cdd83c9c41bb632761df7cdf580e3c634694f8a13038e3c3f4ac78f973b,https://fanaf.org/wp-content/uploads/2023/02/ANNUAIRE_FANAF_2021_30e_Edition.pdf
+fanaf_yearbook,2023,,ok,fanaf_yearbook_2023.pdf,2045188,7d19c1b03f65706a3bd2064caa159305b6667033c8e88a079f538176e1eeff30,https://fanaf.org/wp-content/uploads/2025/04/ANNUAIRE_FANAF_2023_32e_Edition.pdf
+fanaf_yearbook,2024,,ok,fanaf_yearbook_2024.pdf,8602939,0f9917f1d26eaa0412278c335d8b0d1b07079cc1d5f13770228b3cdd8e0891c0,https://fanaf.org/wp-content/uploads/2026/04/FANAF-ANNUAIRE-MARCHES-2026.pdf
+fanaf_markets,2023,,ok,fanaf_markets_2019_2023.pdf,2731982,b67eb1b4fab5e0c5a7a762c26c1f78e28d789d557ab9ec00a175e113d8929a18,https://fanaf.org/wp-content/uploads/2025/04/Brochure-sur-les-marchees-2019-2023-1-1.pdf

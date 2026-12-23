@@ -1,0 +1,987 @@
+source_file,year,quarter,where,title,rows_read,table_key,layout
+data/raw/fanaf_markets_2019_2023.pdf,2019,4,2.2.1,"FANAF markets 2019-2023, section 2.2.1",1,fanaf_markets_2019_2023_section_2_2_1,figures
+data/raw/fanaf_markets_2019_2023.pdf,2019,4,2.2.2,"FANAF markets 2019-2023, section 2.2.2",1,fanaf_markets_2019_2023_section_2_2_2,figures
+data/raw/fanaf_markets_2019_2023.pdf,2019,4,2.2.4,"FANAF markets 2019-2023, section 2.2.4",2,fanaf_markets_2019_2023_section_2_2_4,figures
+data/raw/fanaf_markets_2019_2023.pdf,2019,4,2.2.5,"FANAF markets 2019-2023, section 2.2.5",1,fanaf_markets_2019_2023_section_2_2_5,figures
+data/raw/fanaf_markets_2019_2023.pdf,2019,4,2.2.7,"FANAF markets 2019-2023, section 2.2.7",1,fanaf_markets_2019_2023_section_2_2_7,figures
+data/raw/fanaf_markets_2019_2023.pdf,2019,4,2.3.1,"FANAF markets 2019-2023, section 2.3.1",1,fanaf_markets_2019_2023_section_2_3_1,figures
+data/raw/fanaf_markets_2019_2023.pdf,2019,4,2.3.2,"FANAF markets 2019-2023, section 2.3.2",1,fanaf_markets_2019_2023_section_2_3_2,figures
+data/raw/fanaf_markets_2019_2023.pdf,2019,4,2.3.4,"FANAF markets 2019-2023, section 2.3.4",1,fanaf_markets_2019_2023_section_2_3_4,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,64,Le marche de l'assurance: PRIMES EMISES (AFFAIRES DIRECTES),4,le_marche_de_l_assurance_primes_emises_a,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,64,Le marche de l'assurance: RESULTATS ET MARGE (NON VIE),16,le_marche_de_l_assurance_resultats_et_ma,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,64,Le marche de l'assurance: RESULTATS ET MARGE (VIE),16,le_marche_de_l_assurance_resultats_et_ma,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,65,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,65,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,65,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,66,A - Emissions nettes,5,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,66,B - Prestations versees,4,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,66,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,67,A - Emissions nettes,7,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,67,C - Autres chiffres cles,14,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,68,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,68,B - Prestations versees,5,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,68,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,69,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,69,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,69,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,70,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,70,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,70,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,71,A - Emissions nettes,9,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,71,B - Prestations versees,9,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,71,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,72,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,72,B - Prestations versees,8,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,72,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,73,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,73,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,73,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,74,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,74,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,74,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,75,A - Emissions nettes,24,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,75,B - Sinistralite,12,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,75,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,76,A - Emissions nettes,26,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,76,B - Sinistralite,13,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,76,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,77,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,77,B - Sinistralite,13,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,77,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,78,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,78,B - Sinistralite,7,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,78,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,79,A - Emissions nettes,24,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,79,B - Sinistralite,12,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,79,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,80,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,80,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,80,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,81,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,81,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,81,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,82,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,82,B - Sinistralite,5,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,82,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,83,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,83,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,84,A - Emissions nettes,24,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,84,B - Sinistralite,13,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,84,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,85,A - Emissions nettes,30,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,85,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,85,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,86,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,86,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,86,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,87,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,87,B - Sinistralite,12,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,87,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,88,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,88,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,88,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,89,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,89,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,89,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,90,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,90,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,69,Le marche de l'assurance: MARCHE NON VIE,20,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,69,Le marche de l'assurance: MARCHE VIE,18,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,70,A - Emissions nettes,5,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,70,B - Prestations versees,4,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,70,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,71,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,71,B - Prestations versees,7,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,71,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,72,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,72,B - Prestations versees,8,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,72,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,73,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,73,B - Prestations versees,4,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,73,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,74,A - Emissions nettes,7,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,74,B - Prestations versees,7,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,74,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,75,A - Emissions nettes,7,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,75,B - Prestations versees,7,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,75,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,76,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,76,B - Prestations versees,8,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,76,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,77,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,77,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,77,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,78,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,78,B - Prestations versees,8,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,78,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,79,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,79,B - Prestations versees,8,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,79,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,80,A - Emissions nettes,26,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,80,B - Sinistralite,15,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,80,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,81,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,81,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,81,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,82,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,82,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,82,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,83,A - Emissions nettes,37,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,83,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,83,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,84,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,84,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,84,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,85,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,85,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,85,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,86,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,86,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,86,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,87,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,87,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,87,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,88,A - Emissions nettes,37,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,88,B - Sinistralite,13,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,88,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,89,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,89,B - Sinistralite,15,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,89,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,90,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,90,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,90,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,91,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,91,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,91,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,92,A - Emissions nettes,37,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,92,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,92,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,93,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,93,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,93,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,94,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,94,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,94,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,95,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,95,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,95,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,96,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,96,B - Sinistralite,2,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,96,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,100,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,100,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,100,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,101,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,101,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,101,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,102,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,102,B - Sinistralite,15,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,102,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,74,Le marche de l'assurance: MARCHE NON VIE,24,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,74,Le marche de l'assurance: MARCHE VIE,22,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,75,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,75,B - Prestations versees,5,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,75,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,76,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,76,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,76,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,77,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,77,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,77,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,78,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,78,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,78,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,79,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,79,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,79,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,80,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,80,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,80,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,81,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,81,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,81,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,82,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,82,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,82,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,83,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,83,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,83,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,84,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,84,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,84,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,85,A - Emissions nettes,24,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,85,B - Sinistralite,12,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,85,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,86,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,86,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,86,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,87,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,87,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,87,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,88,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,88,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,88,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,89,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,89,B - Sinistralite,13,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,89,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,90,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,90,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,90,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,91,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,91,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,91,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,92,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,92,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,92,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,93,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,93,B - Sinistralite,13,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,93,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,94,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,94,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,94,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,95,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,95,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,95,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,96,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,96,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,96,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,97,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,97,B - Sinistralite,6,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,97,C - Autres chiffres cles,14,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,98,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,98,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,98,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,99,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,99,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,99,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,100,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,100,B - Sinistralite,6,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,100,C - Autres chiffres cles,14,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,101,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,101,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,101,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,102,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,102,B - Sinistralite,15,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,102,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,103,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,103,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,103,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,104,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,104,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,104,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,79,Le marche de l'assurance: MARCHE NON VIE,24,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,79,Le marche de l'assurance: MARCHE VIE,22,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,80,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,80,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,80,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,81,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,81,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,81,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,82,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,82,B - Prestations versees,13,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,82,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,83,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,83,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,83,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,84,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,84,B - Prestations versees,11,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,84,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,85,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,85,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,85,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,86,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,86,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,86,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,87,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,87,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,87,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,89,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,89,B - Sinistralite,11,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,89,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,90,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,90,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,90,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,91,A - Emissions nettes,39,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,91,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,91,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,92,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,92,B - Sinistralite,12,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,92,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,93,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,93,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,93,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,94,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,94,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,94,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,95,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,95,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,95,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,96,A - Emissions nettes,45,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,96,B - Sinistralite,15,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,96,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,97,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,97,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,97,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,98,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,98,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,98,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,99,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,99,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,99,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,75,Le marche de l'assurance: MARCHE NON VIE,24,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,75,Le marche de l'assurance: MARCHE VIE,22,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,76,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,76,B - Prestations versees,5,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,76,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,77,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,77,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,77,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,78,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,78,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,78,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,79,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,79,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,79,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,80,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,80,B - Prestations versees,11,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,80,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,81,A - Emissions nettes,15,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,81,B - Prestations versees,15,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,81,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,82,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,82,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,82,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,83,A - Emissions nettes,17,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,83,B - Prestations versees,17,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,83,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,84,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,84,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,84,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,85,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,85,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,85,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,86,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,86,B - Sinistralite,13,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,86,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,87,A - Emissions nettes,39,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,87,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,87,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,88,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,88,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,88,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,89,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,89,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,89,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,90,A - Emissions nettes,41,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,90,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,90,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,91,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,91,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,91,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,92,A - Emissions nettes,30,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,92,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,92,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,93,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,93,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,93,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,94,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,94,B - Sinistralite,6,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,94,C - Autres chiffres cles,14,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,95,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,95,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,95,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,96,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,96,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,96,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,97,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,97,B - Sinistralite,7,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,97,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,98,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,98,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,98,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,99,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,99,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,99,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,100,A - Emissions nettes,31,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,100,B - Sinistralite,15,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,100,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,101,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,101,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,101,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,102,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,102,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,102,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,76,Le marche de l'assurance: MARCHE NON VIE,24,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,76,Le marche de l'assurance: MARCHE VIE,22,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,77,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,77,B - Prestations versees,4,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,77,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,78,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,78,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,78,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,79,A - Emissions nettes,4,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,79,B - Prestations versees,4,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,79,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,80,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,80,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,80,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,81,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,81,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,81,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,82,A - Emissions nettes,16,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,82,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,82,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,83,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,83,B - Prestations versees,11,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,83,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,84,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,84,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,84,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,85,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,85,B - Prestations versees,20,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,85,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,86,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,86,B - Sinistralite,10,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,86,C - Autres chiffres cles,14,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,87,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,87,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,87,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,88,A - Emissions nettes,2,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,88,B - Sinistralite,1,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,88,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,89,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,89,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,89,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,90,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,90,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,90,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,91,A - Emissions nettes,46,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,91,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,91,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,93,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,93,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,93,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,94,A - Emissions nettes,31,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,94,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,94,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,95,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,95,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,95,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,96,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,96,B - Sinistralite,6,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,96,C - Autres chiffres cles,14,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,97,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,97,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,97,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,98,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,98,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,98,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,99,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,99,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,99,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,100,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,100,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,100,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,101,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,101,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,101,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,102,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,102,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,102,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,103,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,103,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,103,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,104,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,104,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,104,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,105,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,105,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,105,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,106,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,106,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,106,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,107,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,107,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,107,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,84,Le marche de l'assurance: MARCHE NON VIE,24,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,84,Le marche de l'assurance: MARCHE VIE,22,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,86,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,86,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,86,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,87,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,87,B - Prestations versees,11,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,87,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,88,A - Emissions nettes,9,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,88,B - Prestations versees,9,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,88,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,89,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,89,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,89,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,90,A - Emissions nettes,15,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,90,B - Prestations versees,13,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,90,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,91,A - Emissions nettes,9,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,91,B - Prestations versees,9,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,91,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,92,A - Emissions nettes,22,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,92,B - Prestations versees,21,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,92,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,94,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,94,B - Sinistralite,9,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,94,C - Autres chiffres cles,14,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,95,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,95,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,95,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,96,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,96,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,96,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,97,A - Emissions nettes,41,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,97,B - Sinistralite,15,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,97,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,98,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,98,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,98,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,100,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,100,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,100,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,101,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,101,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,101,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,102,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,102,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,102,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,75,Le marche de l'assurance: MARCHE NON VIE,24,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,75,Le marche de l'assurance: MARCHE VIE,22,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,76,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,76,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,76,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,77,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,77,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,77,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,78,A - Emissions nettes,11,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,78,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,78,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,79,A - Emissions nettes,4,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,79,B - Prestations versees,4,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,79,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,80,A - Emissions nettes,9,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,80,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,80,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,81,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,81,B - Prestations versees,5,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,81,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,82,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,82,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,82,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,83,A - Emissions nettes,9,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,83,B - Prestations versees,9,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,83,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,84,A - Emissions nettes,24,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,84,B - Prestations versees,23,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,84,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,86,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,86,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,86,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,87,A - Emissions nettes,18,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,87,B - Sinistralite,10,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,87,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,88,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,88,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,88,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,89,A - Emissions nettes,37,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,89,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,89,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,90,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,90,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,90,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,92,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,92,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,92,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,93,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,93,B - Sinistralite,11,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,93,C - Autres chiffres cles,14,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,94,A - Emissions nettes,15,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,94,B - Sinistralite,8,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,94,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,95,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,95,B - Sinistralite,6,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,95,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,96,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,96,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,96,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,97,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,97,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,97,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,98,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,98,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,98,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,99,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,99,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,99,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,100,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,100,B - Sinistralite,7,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,100,C - Autres chiffres cles,12,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,101,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,101,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,101,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,102,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,102,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,102,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,103,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,103,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,103,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,104,A - Emissions nettes,35,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,104,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,104,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,105,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,105,B - Sinistralite,6,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,105,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,106,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,106,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,106,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,107,A - Emissions nettes,37,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,107,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,107,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,108,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,108,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,108,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,109,A - Emissions nettes,31,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,109,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,109,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,110,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,110,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,110,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,111,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,111,B - Sinistralite,3,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,111,C - Autres chiffres cles,12,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,112,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,112,B - Sinistralite,11,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,112,C - Autres chiffres cles,22,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,113,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,113,B - Sinistralite,4,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,113,C - Autres chiffres cles,10,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,114,A - Emissions nettes,39,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,114,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,114,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,85,Le marche de l'assurance: CHIFFRES CLES,22,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,86,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,86,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,86,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,87,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,87,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,87,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,88,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,88,B - Prestations versees,2,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,88,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,89,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,89,B - Prestations versees,13,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,89,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,90,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,90,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,90,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,91,A - Emissions nettes,13,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,91,B - Prestations versees,9,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,91,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,92,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,92,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,92,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,93,A - Emissions nettes,13,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,93,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,93,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,94,A - Emissions nettes,13,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,94,B - Prestations versees,13,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,94,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,95,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,95,B - Prestations versees,20,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,95,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,97,Le marche de l'assurance: CHIFFRES CLES,28,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,98,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,98,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,98,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,99,A - Emissions nettes,16,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,99,B - Sinistralite,4,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,99,C - Autres chiffres cles,12,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,73,Le marche de l'assurance: CHIFFRES CLES,24,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,74,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,74,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,74,C - Autres chiffres cles,18,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,75,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,75,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,75,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,76,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,76,B - Prestations versees,3,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,76,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,77,A - Emissions nettes,15,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,77,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,77,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,78,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,78,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,78,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,79,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,79,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,79,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,80,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,80,B - Prestations versees,20,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,80,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,82,Le marche de l'assurance: CHIFFRES CLES,30,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,83,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,83,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,83,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,84,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,84,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,84,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,85,A - Emissions nettes,26,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,85,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,85,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,86,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,86,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,86,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,87,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,87,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,87,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,88,A - Emissions nettes,35,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,88,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,88,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,89,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,89,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,89,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,90,A - Emissions nettes,37,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,90,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,90,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,91,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,91,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,91,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,92,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,92,B - Sinistralite,12,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,92,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,93,A - Emissions nettes,27,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,93,B - Sinistralite,9,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,93,C - Autres chiffres cles,22,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,94,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,94,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,94,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,100,A - Emissions nettes,18,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,100,B - Sinistralite,8,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,100,C - Autres chiffres cles,12,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,101,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,101,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,101,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,102,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,102,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,102,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,103,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,103,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,103,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,104,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,104,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,104,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,105,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,105,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,105,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,107,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,107,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,107,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,108,A - Emissions nettes,31,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,108,B - Sinistralite,15,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,108,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,109,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,109,B - Sinistralite,4,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,109,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,110,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,110,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,110,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,111,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,111,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,111,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,112,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,112,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,112,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,113,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,113,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,113,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,114,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,114,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,114,C - Autres chiffres cles,18,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,115,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,115,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,115,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,116,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,116,B - Sinistralite,10,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,116,C - Autres chiffres cles,22,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,117,A - Emissions nettes,37,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,117,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,117,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,118,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,118,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,118,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,86,Le marche de l'assurance: CHIFFRES CLES,24,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,87,A - Emissions nettes,10,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,87,B - Prestations versees,10,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,87,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,88,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,88,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,88,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,89,A - Emissions nettes,18,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,89,B - Prestations versees,16,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,89,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,90,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,90,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,90,C - Autres chiffres cles,10,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,91,A - Emissions nettes,7,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,91,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,91,C - Autres chiffres cles,10,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,92,A - Emissions nettes,13,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,92,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,92,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,93,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,93,B - Prestations versees,9,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,93,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,94,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,94,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,94,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,95,A - Emissions nettes,19,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,95,B - Prestations versees,20,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,95,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,96,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,96,B - Prestations versees,8,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,96,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,97,Le marche de l'assurance: CHIFFRES CLES,30,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,98,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,98,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,98,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,99,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,99,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,99,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,69,Le marche de l'assurance: CHIFFRES CLES,24,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,70,A - Emissions nettes,5,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,70,B - Prestations versees,5,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,70,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,71,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,71,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,71,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,72,A - Emissions nettes,18,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,72,B - Prestations versees,15,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,72,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,73,A - Emissions nettes,7,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,73,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,73,C - Autres chiffres cles,10,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,74,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,74,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,74,C - Autres chiffres cles,10,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,75,A - Emissions nettes,19,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,75,B - Prestations versees,20,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,75,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,76,Le marche de l'assurance: CHIFFRES CLES,30,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,77,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,77,B - Sinistralite,10,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,77,C - Autres chiffres cles,12,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,78,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,78,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,78,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,79,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,79,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,79,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,80,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,80,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,80,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,81,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,81,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,81,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,82,A - Emissions nettes,16,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,82,B - Sinistralite,9,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,82,C - Autres chiffres cles,12,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,83,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,83,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,83,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,84,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,84,B - Sinistralite,9,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,84,C - Autres chiffres cles,12,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,85,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,85,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,85,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,86,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,86,B - Sinistralite,4,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,86,C - Autres chiffres cles,11,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,87,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,87,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,87,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,100,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,100,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,100,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,101,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,101,B - Sinistralite,9,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,101,C - Autres chiffres cles,13,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,102,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,102,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,102,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,103,A - Emissions nettes,44,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,103,B - Sinistralite,22,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,103,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,104,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,104,B - Sinistralite,6,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,104,C - Autres chiffres cles,13,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,105,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,105,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,105,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,106,A - Emissions nettes,31,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,106,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,106,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,107,A - Emissions nettes,18,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,107,B - Sinistralite,8,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,107,C - Autres chiffres cles,13,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,108,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,108,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,108,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,109,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,109,B - Sinistralite,9,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,109,C - Autres chiffres cles,13,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,110,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,110,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,110,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,111,A - Emissions nettes,33,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,111,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,111,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,112,A - Emissions nettes,18,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,112,B - Sinistralite,9,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,112,C - Autres chiffres cles,13,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,113,A - Emissions nettes,26,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,113,B - Sinistralite,9,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,113,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,114,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,114,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,114,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,115,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,115,B - Sinistralite,9,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,115,C - Autres chiffres cles,13,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,87,Le marche de l'assurance: CHIFFRES CLES,26,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,88,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,88,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,88,C - Autres chiffres cles,22,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,89,A - Emissions nettes,18,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,89,B - Prestations versees,16,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,89,C - Autres chiffres cles,22,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,90,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,90,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,90,C - Autres chiffres cles,22,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,91,A - Emissions nettes,7,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,91,B - Prestations versees,5,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,91,C - Autres chiffres cles,11,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,92,A - Emissions nettes,12,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,92,B - Prestations versees,12,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,92,C - Autres chiffres cles,22,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,93,A - Emissions nettes,5,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,93,B - Prestations versees,3,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,93,C - Autres chiffres cles,11,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,94,A - Emissions nettes,19,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,94,B - Prestations versees,20,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,94,C - Autres chiffres cles,22,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,95,A - Emissions nettes,9,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,95,B - Prestations versees,8,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,95,C - Autres chiffres cles,11,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,97,Le marche de l'assurance: CHIFFRES CLES,32,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,98,A - Emissions nettes,20,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,98,B - Sinistralite,10,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,98,C - Autres chiffres cles,13,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,99,A - Emissions nettes,36,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,99,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,99,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures

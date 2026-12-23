@@ -1,0 +1,50 @@
+raw_name,company_id,first_year,last_year,values
+2ACI IARD CI,2aci_iard_ci,2016,2024,212
+ACTIVA IARD CI,activa_iard_ci,2020,2024,100
+ALLIANCE AFRICAINE IARD CI,alliance_africaine_iard_ci,2006,2015,347
+ALLIANCE AFRICAINE VIE CI,alliance_africaine_vie_ci,2006,2015,193
+ALLIANZ IARD CI,allianz_iard_ci,2006,2022,695
+ALLIANZ VIE CI,allianz_vie_ci,2006,2022,427
+AMSA IARD CI,amsa_iard_ci,2006,2024,352
+ATLANTASANAD IARD CI,atlantasanad_iard_ci,2017,2024,187
+ATLANTIQUE IARD CI,atlantique_iard_ci,2008,2024,723
+ATLANTIQUE MULTIRISQUES IARD CI,atlantique_multirisques_iard_ci,2007,2010,140
+ATLANTIQUE VIE CI,atlantique_vie_ci,2006,2024,480
+ATLAS IARD CI,atlas_iard_ci,2006,2017,511
+AXA IARD CI,axa_iard_ci,2006,2024,786
+AXA VIE CI,axa_vie_ci,2016,2018,57
+CEA IARD CI,cea_iard_ci,2006,2011,260
+CEA VIE CI,cea_vie_ci,2006,2015,90
+COMAR IARD CI,comar_iard_ci,2017,2024,287
+CORIS IARD CI,coris_iard_ci,2024,2024,32
+FEDERALE IARD CI,federale_iard_ci,2007,2012,250
+GNA IARD CI,gna_iard_ci,2008,2024,539
+LEADWAY VIE CI,leadway_vie_ci,2016,2021,59
+LMAI VIE CI,lmai_vie_ci,2006,2014,238
+LOYALE IARD CI,loyale_iard_ci,2006,2024,527
+LOYALE VIE CI,loyale_vie_ci,2006,2021,278
+MATCA IARD CI,matca_iard_ci,2009,2021,204
+MCA IARD CI,mca_iard_ci,2006,2007,58
+NSIA IARD CI,nsia_iard_ci,2006,2024,796
+NSIA VIE CI,nsia_vie_ci,2006,2024,498
+PRUDENTIAL BELIFE VIE CI,prudential_belife_vie_ci,2013,2024,273
+SAAR IARD CI,saar_iard_ci,2016,2024,228
+SAAR VIE CI,saar_vie_ci,2016,2024,132
+SANLAMALLIANZ IARD CI,sanlamallianz_iard_ci,2006,2024,763
+SANLAMALLIANZ VIE CI,sanlamallianz_vie_ci,2006,2024,405
+SERENITY IARD CI,serenity_iard_ci,2012,2024,449
+SIAM IARD CI,siam_iard_ci,2017,2024,189
+SIDAM IARD CI,sidam_iard_ci,2006,2017,526
+SMA VIE CI,sma_vie_ci,2008,2010,64
+SMABTP IARD CI,smabtp_iard_ci,2020,2021,62
+SOLIDARITE AFRICAINE IARD CI,solidarite_africaine_iard_ci,2006,2015,416
+SOMAT IARD CI,somat_iard_ci,2006,2007,52
+SONAM IARD CI,sonam_iard_ci,2016,2024,248
+SONAM VIE CI,sonam_vie_ci,2024,2024,19
+STANE IARD CI,stane_iard_ci,2017,2017,25
+SUNU IARD CI,sunu_iard_ci,2006,2024,751
+SUNU VIE CI,sunu_vie_ci,2006,2024,528
+TSA IARD CI,tsa_iard_ci,2006,2015,394
+WAFA IARD CI,wafa_iard_ci,2020,2024,100
+WAFA VIE CI,wafa_vie_ci,2020,2021,32
+YAKO VIE CI,yako_vie_ci,2024,2024,21

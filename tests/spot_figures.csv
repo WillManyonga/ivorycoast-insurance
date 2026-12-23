@@ -1,0 +1,9 @@
+company_id,year,quarter,line,measure,value
+atlantique_vie_ci,2024,4,group_life,gross_premium,305360000
+atlantique_vie_ci,2024,4,group_life,claims,106404000
+sanlamallianz_iard_ci,2024,4,nl_total,gross_premium,106541746000
+sanlamallianz_iard_ci,2024,4,nl_property,gross_claims,8053470000
+prudential_belife_vie_ci,2024,4,total,gross_premium,21273121000
+sunu_vie_ci,2007,4,group_life,gross_premium,6177985000
+sanlamallianz_iard_ci,2007,4,nl_motor,gross_premium,5248252000
+_market,2010,4,total,gross_premium,82611404000

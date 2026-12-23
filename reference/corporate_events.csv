@@ -1,0 +1,15 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2008,rename,allianz_vie_ci,allianz_vie_ci,allianz_vie_ci,AGF Vie appears as Allianz Vie from the 2009 yearbook,FANAF yearbooks
+2008,rename,allianz_iard_ci,allianz_iard_ci,allianz_iard_ci,AGF appears as Allianz from the 2009 yearbook,FANAF yearbooks
+2013,rename,sanlamallianz_vie_ci,sanlamallianz_vie_ci,sanlamallianz_vie_ci,Colina Vie becomes Saham Assurance Vie; its 2012 premium is printed under both names,FANAF yearbooks (same premium under both names for the same year)
+2013,rename,sanlamallianz_iard_ci,sanlamallianz_iard_ci,sanlamallianz_iard_ci,Colina becomes Saham Assurance; its 2012 premium is printed under both names,FANAF yearbooks (same premium under both names for the same year)
+2020,rename,sanlamallianz_iard_ci,sanlamallianz_iard_ci,sanlamallianz_iard_ci,Saham becomes Sanlam between the 2018 and 2021 yearbooks,FANAF yearbooks
+2020,rename,sanlamallianz_vie_ci,sanlamallianz_vie_ci,sanlamallianz_vie_ci,Saham Vie becomes Sanlam Vie between the 2018 and 2021 yearbooks,FANAF yearbooks
+2024,merger,allianz_vie_ci,sanlamallianz_vie_ci,sanlamallianz_vie_ci,The 2024 yearbook prints SanlamAllianz Vie's 2023 premium as exactly Sanlam Vie plus Allianz Vie,FANAF yearbooks (same premium under both names for the same year)
+2024,merger,allianz_iard_ci,sanlamallianz_iard_ci,sanlamallianz_iard_ci,The 2024 yearbook prints SanlamAllianz's 2023 premium as exactly Sanlam plus Allianz,FANAF yearbooks (same premium under both names for the same year)
+2014,rename,sunu_vie_ci,sunu_vie_ci,sunu_vie_ci,UA Vie becomes Sunu Assurances Vie; its 2013 premium is printed under both names,FANAF yearbooks (same premium under both names for the same year)
+2014,rename,sunu_iard_ci,sunu_iard_ci,sunu_iard_ci,LMAI IARD becomes Sunu Assurances IARD; its 2013 premium is printed under both names,FANAF yearbooks (same premium under both names for the same year)
+2015,merger,lmai_vie_ci,sunu_vie_ci,sunu_vie_ci,LMAI Vie stops in 2014 (CFAF 14.1bn) and Sunu Vie rises from 24.6bn to 39.5bn in 2015: probably absorbed (to confirm),FANAF yearbooks
+2014,rename,atlantique_vie_ci,atlantique_vie_ci,atlantique_vie_ci,STAM Vie becomes Atlantique Assurances Vie; its 2013 premium is printed under both names,FANAF yearbooks (same premium under both names for the same year)
+2012,rename,tsa_iard_ci,tsa_iard_ci,tsa_iard_ci,SONAR-CI becomes Tropical Societe d'Assurances (TSA); its 2011 premium is printed under both names,FANAF yearbooks (same premium under both names for the same year)
+2018,rename,prudential_belife_vie_ci,prudential_belife_vie_ci,prudential_belife_vie_ci,Belife becomes Prudential Belife; its 2017 premium is printed under both names,FANAF yearbooks (same premium under both names for the same year)

@@ -1,0 +1,50 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^ALLIANCE AFRICAINE VIE CI$,alliance_africaine_vie_ci,,,ids are resolved in tools/build_figures.py
+20,^ALLIANZ VIE CI$,allianz_vie_ci,,,ids are resolved in tools/build_figures.py
+30,^ATLANTIQUE VIE CI$,atlantique_vie_ci,,,ids are resolved in tools/build_figures.py
+40,^AXA VIE CI$,axa_vie_ci,,,ids are resolved in tools/build_figures.py
+50,^CEA VIE CI$,cea_vie_ci,,,ids are resolved in tools/build_figures.py
+60,^LEADWAY VIE CI$,leadway_vie_ci,,,ids are resolved in tools/build_figures.py
+70,^LMAI VIE CI$,lmai_vie_ci,,,ids are resolved in tools/build_figures.py
+80,^LOYALE VIE CI$,loyale_vie_ci,,,ids are resolved in tools/build_figures.py
+90,^NSIA VIE CI$,nsia_vie_ci,,,ids are resolved in tools/build_figures.py
+100,^PRUDENTIAL BELIFE VIE CI$,prudential_belife_vie_ci,,,ids are resolved in tools/build_figures.py
+110,^SAAR VIE CI$,saar_vie_ci,,,ids are resolved in tools/build_figures.py
+120,^SANLAMALLIANZ VIE CI$,sanlamallianz_vie_ci,,,ids are resolved in tools/build_figures.py
+130,^SMA VIE CI$,sma_vie_ci,,,ids are resolved in tools/build_figures.py
+140,^SONAM VIE CI$,sonam_vie_ci,,,ids are resolved in tools/build_figures.py
+150,^SUNU VIE CI$,sunu_vie_ci,,,ids are resolved in tools/build_figures.py
+160,^WAFA VIE CI$,wafa_vie_ci,,,ids are resolved in tools/build_figures.py
+170,^YAKO VIE CI$,yako_vie_ci,,,ids are resolved in tools/build_figures.py
+180,^2ACI IARD CI$,2aci_iard_ci,,,ids are resolved in tools/build_figures.py
+190,^ACTIVA IARD CI$,activa_iard_ci,,,ids are resolved in tools/build_figures.py
+200,^ALLIANCE AFRICAINE IARD CI$,alliance_africaine_iard_ci,,,ids are resolved in tools/build_figures.py
+210,^ALLIANZ IARD CI$,allianz_iard_ci,,,ids are resolved in tools/build_figures.py
+220,^AMSA IARD CI$,amsa_iard_ci,,,ids are resolved in tools/build_figures.py
+230,^ATLANTASANAD IARD CI$,atlantasanad_iard_ci,,,ids are resolved in tools/build_figures.py
+240,^ATLANTIQUE IARD CI$,atlantique_iard_ci,,,ids are resolved in tools/build_figures.py
+250,^ATLANTIQUE MULTIRISQUES IARD CI$,atlantique_multirisques_iard_ci,,,ids are resolved in tools/build_figures.py
+260,^ATLAS IARD CI$,atlas_iard_ci,,,ids are resolved in tools/build_figures.py
+270,^AXA IARD CI$,axa_iard_ci,,,ids are resolved in tools/build_figures.py
+280,^CEA IARD CI$,cea_iard_ci,,,ids are resolved in tools/build_figures.py
+290,^COMAR IARD CI$,comar_iard_ci,,,ids are resolved in tools/build_figures.py
+300,^CORIS IARD CI$,coris_iard_ci,,,ids are resolved in tools/build_figures.py
+310,^FEDERALE IARD CI$,federale_iard_ci,,,ids are resolved in tools/build_figures.py
+320,^GNA IARD CI$,gna_iard_ci,,,ids are resolved in tools/build_figures.py
+330,^LOYALE IARD CI$,loyale_iard_ci,,,ids are resolved in tools/build_figures.py
+340,^MATCA IARD CI$,matca_iard_ci,,,ids are resolved in tools/build_figures.py
+350,^MCA IARD CI$,mca_iard_ci,,,ids are resolved in tools/build_figures.py
+360,^NSIA IARD CI$,nsia_iard_ci,,,ids are resolved in tools/build_figures.py
+370,^SAAR IARD CI$,saar_iard_ci,,,ids are resolved in tools/build_figures.py
+380,^SANLAMALLIANZ IARD CI$,sanlamallianz_iard_ci,,,ids are resolved in tools/build_figures.py
+390,^SERENITY IARD CI$,serenity_iard_ci,,,ids are resolved in tools/build_figures.py
+400,^SIAM IARD CI$,siam_iard_ci,,,ids are resolved in tools/build_figures.py
+410,^SIDAM IARD CI$,sidam_iard_ci,,,ids are resolved in tools/build_figures.py
+420,^SMABTP IARD CI$,smabtp_iard_ci,,,ids are resolved in tools/build_figures.py
+430,^SOLIDARITE AFRICAINE IARD CI$,solidarite_africaine_iard_ci,,,ids are resolved in tools/build_figures.py
+440,^SOMAT IARD CI$,somat_iard_ci,,,ids are resolved in tools/build_figures.py
+450,^SONAM IARD CI$,sonam_iard_ci,,,ids are resolved in tools/build_figures.py
+460,^STANE IARD CI$,stane_iard_ci,,,ids are resolved in tools/build_figures.py
+470,^SUNU IARD CI$,sunu_iard_ci,,,ids are resolved in tools/build_figures.py
+480,^TSA IARD CI$,tsa_iard_ci,,,ids are resolved in tools/build_figures.py
+490,^WAFA IARD CI$,wafa_iard_ci,,,ids are resolved in tools/build_figures.py
