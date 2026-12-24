@@ -1,0 +1,701 @@
+country,year,segment,row_type,name,basis,currency,local_m,usd_m,lcu_per_usd,market_share
+Côte d'Ivoire,2006,Non-life,class,Motor,gross_premium,XOF,26206.725,50.1636,522.4256,
+Côte d'Ivoire,2006,Non-life,class,Accident and health,gross_premium,XOF,21190.287,40.5613,522.4256,
+Côte d'Ivoire,2006,Non-life,class,Fire and other property damage,gross_premium,XOF,14645.633,28.0339,522.4256,
+Côte d'Ivoire,2006,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,8908.848,17.0529,522.4256,
+Côte d'Ivoire,2006,Non-life,class,Liability,gross_premium,XOF,3850.698,7.3708,522.4256,
+Côte d'Ivoire,2006,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,1923.972,3.6828,522.4256,
+Côte d'Ivoire,2006,Non-life,class,Not split by class,gross_premium,XOF,5419.841,10.3744,522.4256,
+Côte d'Ivoire,2006,Non-life,total,Total,gross_premium,XOF,82146.004,157.2396,522.4256,
+Côte d'Ivoire,2006,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,19364.657,37.0668,522.4256,0.235735
+Côte d'Ivoire,2006,Non-life,insurer,NSIA,gross_premium,XOF,10670.763,20.4254,522.4256,0.1299
+Côte d'Ivoire,2006,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,7641.683,14.6273,522.4256,0.093026
+Côte d'Ivoire,2006,Non-life,insurer,AXA,gross_premium,XOF,7190.225,13.7632,522.4256,0.08753
+Côte d'Ivoire,2006,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,6408.62,12.267,522.4256,0.078015
+Côte d'Ivoire,2006,Non-life,insurer,La Loyale,gross_premium,XOF,5500.772,10.5293,522.4256,0.066963
+Côte d'Ivoire,2006,Non-life,insurer,SIDAM,gross_premium,XOF,4436.111,8.4914,522.4256,0.054003
+Côte d'Ivoire,2006,Non-life,insurer,CEA (Compagnie Euro-Africaine),gross_premium,XOF,2527.282,4.8376,522.4256,0.030766
+Côte d'Ivoire,2006,Non-life,insurer,Atlas,gross_premium,XOF,2516.996,4.8179,522.4256,0.030641
+Côte d'Ivoire,2006,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,2328.069,4.4563,522.4256,0.028341
+Côte d'Ivoire,2006,Non-life,insurer,AMSA,gross_premium,XOF,2113.474,4.0455,522.4256,0.025728
+Côte d'Ivoire,2006,Non-life,insurer,Mutuelle Centrale d'Assurances,gross_premium,XOF,2014.586,3.8562,522.4256,0.024524
+Côte d'Ivoire,2006,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,1467.695,2.8094,522.4256,0.017867
+Côte d'Ivoire,2006,Non-life,insurer,SOMAT,gross_premium,XOF,1309.546,2.5067,522.4256,0.015942
+Côte d'Ivoire,2006,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,1235.685,2.3653,522.4256,0.015043
+Côte d'Ivoire,2006,Life,class,Individual savings and capitalisation,gross_premium,XOF,28674.345,54.8869,522.4256,
+Côte d'Ivoire,2006,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,10810.444,20.6928,522.4256,
+Côte d'Ivoire,2006,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,10117.781,19.3669,522.4256,
+Côte d'Ivoire,2006,Life,class,Other and inward reinsurance,gross_premium,XOF,404.809,0.7749,522.4256,
+Côte d'Ivoire,2006,Life,class,Not split by class,gross_premium,XOF,5381.69,10.3014,522.4256,
+Côte d'Ivoire,2006,Life,total,Total,gross_premium,XOF,55389.069,106.0229,522.4256,
+Côte d'Ivoire,2006,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,15145.171,28.9901,522.4256,0.273432
+Côte d'Ivoire,2006,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,10111.017,19.354,522.4256,0.182545
+Côte d'Ivoire,2006,Life,insurer,NSIA Vie,gross_premium,XOF,8092.549,15.4903,522.4256,0.146104
+Côte d'Ivoire,2006,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,6075.622,11.6296,522.4256,0.10969
+Côte d'Ivoire,2006,Life,insurer,LMAI Vie (Millenium),gross_premium,XOF,5629.29,10.7753,522.4256,0.101632
+Côte d'Ivoire,2006,Life,insurer,La Loyale Vie,gross_premium,XOF,2214.767,4.2394,522.4256,0.039986
+Côte d'Ivoire,2006,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,1961.548,3.7547,522.4256,0.035414
+Côte d'Ivoire,2006,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,659.033,1.2615,522.4256,0.011898
+Côte d'Ivoire,2006,Life,insurer,CEA Vie (Compagnie Euro-Africaine),gross_premium,XOF,118.382,0.2266,522.4256,0.002137
+Côte d'Ivoire,2007,Non-life,class,Motor,gross_premium,XOF,29117.924,60.8355,478.6337,
+Côte d'Ivoire,2007,Non-life,class,Accident and health,gross_premium,XOF,24156.388,50.4695,478.6337,
+Côte d'Ivoire,2007,Non-life,class,Fire and other property damage,gross_premium,XOF,13715.639,28.6558,478.6337,
+Côte d'Ivoire,2007,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,9323.785,19.48,478.6337,
+Côte d'Ivoire,2007,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,4309.906,9.0046,478.6337,
+Côte d'Ivoire,2007,Non-life,class,Liability,gross_premium,XOF,4258.871,8.898,478.6337,
+Côte d'Ivoire,2007,Non-life,class,Not split by class,gross_premium,XOF,3780.112,7.8977,478.6337,
+Côte d'Ivoire,2007,Non-life,total,Total,gross_premium,XOF,88662.625,185.2411,478.6337,
+Côte d'Ivoire,2007,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,20607.464,43.0548,478.6337,0.232426
+Côte d'Ivoire,2007,Non-life,insurer,NSIA,gross_premium,XOF,12339.582,25.7808,478.6337,0.139175
+Côte d'Ivoire,2007,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,7825.374,16.3494,478.6337,0.08826
+Côte d'Ivoire,2007,Non-life,insurer,AXA,gross_premium,XOF,7716.601,16.1221,478.6337,0.087033
+Côte d'Ivoire,2007,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,7053.667,14.7371,478.6337,0.079556
+Côte d'Ivoire,2007,Non-life,insurer,La Loyale,gross_premium,XOF,6873.577,14.3608,478.6337,0.077525
+Côte d'Ivoire,2007,Non-life,insurer,SIDAM,gross_premium,XOF,4675.904,9.7693,478.6337,0.052738
+Côte d'Ivoire,2007,Non-life,insurer,Atlas,gross_premium,XOF,2571.255,5.3721,478.6337,0.029
+Côte d'Ivoire,2007,Non-life,insurer,CEA (Compagnie Euro-Africaine),gross_premium,XOF,2338.273,4.8853,478.6337,0.026373
+Côte d'Ivoire,2007,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,2232.686,4.6647,478.6337,0.025182
+Côte d'Ivoire,2007,Non-life,insurer,Atlantique Multirisques,gross_premium,XOF,2207.02,4.6111,478.6337,0.024892
+Côte d'Ivoire,2007,Non-life,insurer,Mutuelle Centrale d'Assurances,gross_premium,XOF,1991.934,4.1617,478.6337,0.022466
+Côte d'Ivoire,2007,Non-life,insurer,AMSA,gross_premium,XOF,1597.302,3.3372,478.6337,0.018016
+Côte d'Ivoire,2007,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,1427.81,2.9831,478.6337,0.016104
+Côte d'Ivoire,2007,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,1303.841,2.7241,478.6337,0.014706
+Côte d'Ivoire,2007,Non-life,insurer,SOMAT,gross_premium,XOF,1160.397,2.4244,478.6337,0.013088
+Côte d'Ivoire,2007,Non-life,insurer,Federale d'Assurances,gross_premium,XOF,1070.286,2.2361,478.6337,0.012071
+Côte d'Ivoire,2007,Life,class,Individual savings and capitalisation,gross_premium,XOF,30556.484,63.8411,478.6337,
+Côte d'Ivoire,2007,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,12279.779,25.6559,478.6337,
+Côte d'Ivoire,2007,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,11116.802,23.2261,478.6337,
+Côte d'Ivoire,2007,Life,class,Other and inward reinsurance,gross_premium,XOF,487.799,1.0191,478.6337,
+Côte d'Ivoire,2007,Life,class,Not split by class,gross_premium,XOF,5556.557,11.6092,478.6337,
+Côte d'Ivoire,2007,Life,total,Total,gross_premium,XOF,59997.421,125.3514,478.6337,
+Côte d'Ivoire,2007,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,14907.606,31.1462,478.6337,0.248471
+Côte d'Ivoire,2007,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,11171.04,23.3394,478.6337,0.186192
+Côte d'Ivoire,2007,Life,insurer,NSIA Vie,gross_premium,XOF,8179.362,17.089,478.6337,0.136329
+Côte d'Ivoire,2007,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,7380.685,15.4203,478.6337,0.123017
+Côte d'Ivoire,2007,Life,insurer,LMAI Vie (Millenium),gross_premium,XOF,6355.581,13.2786,478.6337,0.105931
+Côte d'Ivoire,2007,Life,insurer,La Loyale Vie,gross_premium,XOF,3172.883,6.629,478.6337,0.052884
+Côte d'Ivoire,2007,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,2106.52,4.4011,478.6337,0.03511
+Côte d'Ivoire,2007,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,1028.484,2.1488,478.6337,0.017142
+Côte d'Ivoire,2007,Life,insurer,CEA Vie (Compagnie Euro-Africaine),gross_premium,XOF,138.704,0.2898,478.6337,0.002312
+Côte d'Ivoire,2008,Non-life,class,Motor,gross_premium,XOF,33096.737,74.2079,446.0,
+Côte d'Ivoire,2008,Non-life,class,Accident and health,gross_premium,XOF,27877.007,62.5045,446.0,
+Côte d'Ivoire,2008,Non-life,class,Fire and other property damage,gross_premium,XOF,17750.254,39.7988,446.0,
+Côte d'Ivoire,2008,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,9344.591,20.952,446.0,
+Côte d'Ivoire,2008,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,5504.59,12.3421,446.0,
+Côte d'Ivoire,2008,Non-life,class,Liability,gross_premium,XOF,4368.141,9.794,446.0,
+Côte d'Ivoire,2008,Non-life,class,Not split by class,gross_premium,XOF,4791.205,10.7426,446.0,
+Côte d'Ivoire,2008,Non-life,total,Total,gross_premium,XOF,102732.525,230.342,446.0,
+Côte d'Ivoire,2008,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,23143.947,51.8923,446.0,0.225284
+Côte d'Ivoire,2008,Non-life,insurer,NSIA,gross_premium,XOF,15086.749,33.8268,446.0,0.146855
+Côte d'Ivoire,2008,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,8200.414,18.3866,446.0,0.079823
+Côte d'Ivoire,2008,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,8025.895,17.9953,446.0,0.078124
+Côte d'Ivoire,2008,Non-life,insurer,AXA,gross_premium,XOF,8003.719,17.9456,446.0,0.077908
+Côte d'Ivoire,2008,Non-life,insurer,La Loyale,gross_premium,XOF,7362.005,16.5067,446.0,0.071662
+Côte d'Ivoire,2008,Non-life,insurer,SIDAM,gross_premium,XOF,6013.179,13.4825,446.0,0.058532
+Côte d'Ivoire,2008,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,3217.649,7.2145,446.0,0.031321
+Côte d'Ivoire,2008,Non-life,insurer,CEA (Compagnie Euro-Africaine),gross_premium,XOF,3144.599,7.0507,446.0,0.03061
+Côte d'Ivoire,2008,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,2835.711,6.3581,446.0,0.027603
+Côte d'Ivoire,2008,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,2413.659,5.4118,446.0,0.023495
+Côte d'Ivoire,2008,Non-life,insurer,Atlas,gross_premium,XOF,2358.363,5.2878,446.0,0.022956
+Côte d'Ivoire,2008,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,2119.906,4.7532,446.0,0.020635
+Côte d'Ivoire,2008,Non-life,insurer,Atlantique Multirisques,gross_premium,XOF,2095.053,4.6974,446.0,0.020393
+Côte d'Ivoire,2008,Non-life,insurer,AMSA,gross_premium,XOF,1867.166,4.1865,446.0,0.018175
+Côte d'Ivoire,2008,Non-life,insurer,Federale d'Assurances,gross_premium,XOF,1239.744,2.7797,446.0,0.012068
+Côte d'Ivoire,2008,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,813.56,1.8241,446.0,0.007919
+Côte d'Ivoire,2008,Life,total,Total,gross_premium,XOF,66708.237,149.57,446.0,
+Côte d'Ivoire,2008,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,15464.712,34.6742,446.0,0.231826
+Côte d'Ivoire,2008,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,14094.98,31.6031,446.0,0.211293
+Côte d'Ivoire,2008,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,8708.852,19.5266,446.0,0.130551
+Côte d'Ivoire,2008,Life,insurer,NSIA Vie,gross_premium,XOF,8341.051,18.7019,446.0,0.125038
+Côte d'Ivoire,2008,Life,insurer,LMAI Vie (Millenium),gross_premium,XOF,7162.413,16.0592,446.0,0.107369
+Côte d'Ivoire,2008,Life,insurer,La Loyale Vie,gross_premium,XOF,3290.671,7.3782,446.0,0.049329
+Côte d'Ivoire,2008,Life,insurer,SMA Vie (Societe du Millenaire),gross_premium,XOF,3130.321,7.0187,446.0,0.046926
+Côte d'Ivoire,2008,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,2673.235,5.9938,446.0,0.040074
+Côte d'Ivoire,2008,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,1150.954,2.5806,446.0,0.017254
+Côte d'Ivoire,2008,Life,insurer,CEA Vie (Compagnie Euro-Africaine),gross_premium,XOF,183.152,0.4107,446.0,0.002746
+Côte d'Ivoire,2009,Non-life,class,Motor,gross_premium,XOF,37932.564,80.6572,470.2934,
+Côte d'Ivoire,2009,Non-life,class,Accident and health,gross_premium,XOF,30276.107,64.3771,470.2934,
+Côte d'Ivoire,2009,Non-life,class,Fire and other property damage,gross_premium,XOF,18894.837,40.1767,470.2934,
+Côte d'Ivoire,2009,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,7422.258,15.7822,470.2934,
+Côte d'Ivoire,2009,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,4498.88,9.5661,470.2934,
+Côte d'Ivoire,2009,Non-life,class,Liability,gross_premium,XOF,3718.498,7.9068,470.2934,
+Côte d'Ivoire,2009,Non-life,total,Total,gross_premium,XOF,103045.624,219.1092,470.2934,
+Côte d'Ivoire,2009,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,23129.623,49.1813,470.2934,0.22446
+Côte d'Ivoire,2009,Non-life,insurer,NSIA,gross_premium,XOF,14390.99,30.6,470.2934,0.139656
+Côte d'Ivoire,2009,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,9952.643,21.1626,470.2934,0.096585
+Côte d'Ivoire,2009,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,8579.676,18.2432,470.2934,0.083261
+Côte d'Ivoire,2009,Non-life,insurer,AXA,gross_premium,XOF,7741.127,16.4602,470.2934,0.075123
+Côte d'Ivoire,2009,Non-life,insurer,La Loyale,gross_premium,XOF,7070.486,15.0342,470.2934,0.068615
+Côte d'Ivoire,2009,Non-life,insurer,SIDAM,gross_premium,XOF,5177.993,11.0101,470.2934,0.05025
+Côte d'Ivoire,2009,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,4825.497,10.2606,470.2934,0.046829
+Côte d'Ivoire,2009,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,4013.845,8.5348,470.2934,0.038952
+Côte d'Ivoire,2009,Non-life,insurer,MATCA,gross_premium,XOF,2789.566,5.9315,470.2934,0.027071
+Côte d'Ivoire,2009,Non-life,insurer,CEA (Compagnie Euro-Africaine),gross_premium,XOF,2748.59,5.8444,470.2934,0.026674
+Côte d'Ivoire,2009,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,2613.293,5.5567,470.2934,0.025361
+Côte d'Ivoire,2009,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,2362.182,5.0228,470.2934,0.022924
+Côte d'Ivoire,2009,Non-life,insurer,AMSA,gross_premium,XOF,1867.574,3.9711,470.2934,0.018124
+Côte d'Ivoire,2009,Non-life,insurer,Atlas,gross_premium,XOF,1857.79,3.9503,470.2934,0.018029
+Côte d'Ivoire,2009,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,1304.6,2.774,470.2934,0.01266
+Côte d'Ivoire,2009,Non-life,insurer,Federale d'Assurances,gross_premium,XOF,1191.714,2.534,470.2934,0.011565
+Côte d'Ivoire,2009,Non-life,insurer,Atlantique Multirisques,gross_premium,XOF,1125.952,2.3941,470.2934,0.010927
+Côte d'Ivoire,2009,Life,class,Individual savings and capitalisation,gross_premium,XOF,27007.441,57.4268,470.2934,
+Côte d'Ivoire,2009,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,17841.629,37.9372,470.2934,
+Côte d'Ivoire,2009,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,17538.653,37.293,470.2934,
+Côte d'Ivoire,2009,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,5266.754,11.1989,470.2934,
+Côte d'Ivoire,2009,Life,class,Other and inward reinsurance,gross_premium,XOF,520.679,1.1071,470.2934,
+Côte d'Ivoire,2009,Life,class,Not split by class,gross_premium,XOF,3393.411,7.2155,470.2934,
+Côte d'Ivoire,2009,Life,total,Total,gross_premium,XOF,71568.567,152.1785,470.2934,
+Côte d'Ivoire,2009,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,14199.617,30.1931,470.2934,0.198406
+Côte d'Ivoire,2009,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,13434.156,28.5655,470.2934,0.18771
+Côte d'Ivoire,2009,Life,insurer,NSIA Vie,gross_premium,XOF,12334.433,26.2271,470.2934,0.172344
+Côte d'Ivoire,2009,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,9317.174,19.8114,470.2934,0.130185
+Côte d'Ivoire,2009,Life,insurer,LMAI Vie (Millenium),gross_premium,XOF,7726.054,16.4282,470.2934,0.107953
+Côte d'Ivoire,2009,Life,insurer,La Loyale Vie,gross_premium,XOF,4364.114,9.2796,470.2934,0.060978
+Côte d'Ivoire,2009,Life,insurer,SMA Vie (Societe du Millenaire),gross_premium,XOF,2903.762,6.1744,470.2934,0.040573
+Côte d'Ivoire,2009,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,2534.674,5.3896,470.2934,0.035416
+Côte d'Ivoire,2009,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,1148.367,2.4418,470.2934,0.016046
+Côte d'Ivoire,2009,Life,insurer,CEA Vie (Compagnie Euro-Africaine),gross_premium,XOF,212.804,0.4525,470.2934,0.002973
+Côte d'Ivoire,2010,Non-life,class,Motor,gross_premium,XOF,41997.998,84.8797,494.7943,
+Côte d'Ivoire,2010,Non-life,class,Accident and health,gross_premium,XOF,30256.236,61.1491,494.7943,
+Côte d'Ivoire,2010,Non-life,class,Fire and other property damage,gross_premium,XOF,19957.993,40.3359,494.7943,
+Côte d'Ivoire,2010,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,9454.818,19.1086,494.7943,
+Côte d'Ivoire,2010,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,5603.338,11.3246,494.7943,
+Côte d'Ivoire,2010,Non-life,class,Liability,gross_premium,XOF,5084.418,10.2758,494.7943,
+Côte d'Ivoire,2010,Non-life,class,Not split by class,gross_premium,XOF,927.525,1.8746,494.7943,
+Côte d'Ivoire,2010,Non-life,total,Total,gross_premium,XOF,113282.326,228.9483,494.7943,
+Côte d'Ivoire,2010,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,25357.002,51.2476,494.7943,0.223839
+Côte d'Ivoire,2010,Non-life,insurer,NSIA,gross_premium,XOF,16530.901,33.4096,494.7943,0.145927
+Côte d'Ivoire,2010,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,11274.878,22.787,494.7943,0.099529
+Côte d'Ivoire,2010,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,9228.547,18.6513,494.7943,0.081465
+Côte d'Ivoire,2010,Non-life,insurer,AXA,gross_premium,XOF,7525.002,15.2083,494.7943,0.066427
+Côte d'Ivoire,2010,Non-life,insurer,La Loyale,gross_premium,XOF,7501.138,15.1601,494.7943,0.066216
+Côte d'Ivoire,2010,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,6033.081,12.1931,494.7943,0.053257
+Côte d'Ivoire,2010,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,5721.957,11.5643,494.7943,0.050511
+Côte d'Ivoire,2010,Non-life,insurer,SIDAM,gross_premium,XOF,4878.053,9.8587,494.7943,0.043061
+Côte d'Ivoire,2010,Non-life,insurer,MATCA,gross_premium,XOF,3296.683,6.6627,494.7943,0.029101
+Côte d'Ivoire,2010,Non-life,insurer,CEA (Compagnie Euro-Africaine),gross_premium,XOF,2945.502,5.953,494.7943,0.026001
+Côte d'Ivoire,2010,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,2362.182,4.7741,494.7943,0.020852
+Côte d'Ivoire,2010,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,2172.495,4.3907,494.7943,0.019178
+Côte d'Ivoire,2010,Non-life,insurer,AMSA,gross_premium,XOF,1867.574,3.7744,494.7943,0.016486
+Côte d'Ivoire,2010,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,1618.342,3.2707,494.7943,0.014286
+Côte d'Ivoire,2010,Non-life,insurer,Atlas,gross_premium,XOF,1617.754,3.2695,494.7943,0.014281
+Côte d'Ivoire,2010,Non-life,insurer,Federale d'Assurances,gross_premium,XOF,1297.758,2.6228,494.7943,0.011456
+Côte d'Ivoire,2010,Non-life,insurer,Atlantique Multirisques,gross_premium,XOF,1125.952,2.2756,494.7943,0.009939
+Côte d'Ivoire,2010,Life,class,Individual savings and capitalisation,gross_premium,XOF,29320.305,59.2576,494.7943,
+Côte d'Ivoire,2010,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,22327.462,45.1247,494.7943,
+Côte d'Ivoire,2010,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,17914.079,36.2051,494.7943,
+Côte d'Ivoire,2010,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,6716.08,13.5735,494.7943,
+Côte d'Ivoire,2010,Life,class,Other and inward reinsurance,gross_premium,XOF,577.15,1.1664,494.7943,
+Côte d'Ivoire,2010,Life,class,Not split by class,gross_premium,XOF,5756.328,11.6338,494.7943,
+Côte d'Ivoire,2010,Life,total,Total,gross_premium,XOF,82611.404,166.9611,494.7943,
+Côte d'Ivoire,2010,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,16053.671,32.4451,494.7943,0.194328
+Côte d'Ivoire,2010,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,16030.611,32.3985,494.7943,0.194048
+Côte d'Ivoire,2010,Life,insurer,NSIA Vie,gross_premium,XOF,14122.877,28.5429,494.7943,0.170956
+Côte d'Ivoire,2010,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,12371.191,25.0027,494.7943,0.149752
+Côte d'Ivoire,2010,Life,insurer,LMAI Vie (Millenium),gross_premium,XOF,5943.821,12.0127,494.7943,0.071949
+Côte d'Ivoire,2010,Life,insurer,La Loyale Vie,gross_premium,XOF,5505.863,11.1276,494.7943,0.066648
+Côte d'Ivoire,2010,Life,insurer,SMA Vie (Societe du Millenaire),gross_premium,XOF,2903.762,5.8686,494.7943,0.03515
+Côte d'Ivoire,2010,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,2534.674,5.1227,494.7943,0.030682
+Côte d'Ivoire,2010,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,1175.803,2.3763,494.7943,0.014233
+Côte d'Ivoire,2010,Life,insurer,CEA Vie (Compagnie Euro-Africaine),gross_premium,XOF,212.804,0.4301,494.7943,0.002576
+Côte d'Ivoire,2011,Non-life,class,Motor,gross_premium,XOF,33375.452,70.8235,471.2486,
+Côte d'Ivoire,2011,Non-life,class,Accident and health,gross_premium,XOF,30310.743,64.3201,471.2486,
+Côte d'Ivoire,2011,Non-life,class,Fire and other property damage,gross_premium,XOF,21670.843,45.986,471.2486,
+Côte d'Ivoire,2011,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,7482.462,15.878,471.2486,
+Côte d'Ivoire,2011,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,5083.19,10.7866,471.2486,
+Côte d'Ivoire,2011,Non-life,class,Liability,gross_premium,XOF,4244.24,9.0064,471.2486,
+Côte d'Ivoire,2011,Non-life,class,"Bonds, guarantees and credit",gross_premium,XOF,213.388,0.4528,471.2486,
+Côte d'Ivoire,2011,Non-life,class,Not split by class,gross_premium,XOF,3133.625,6.6496,471.2486,
+Côte d'Ivoire,2011,Non-life,total,Total,gross_premium,XOF,105513.943,223.9029,471.2486,
+Côte d'Ivoire,2011,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,25355.536,53.805,471.2486,0.240305
+Côte d'Ivoire,2011,Non-life,insurer,NSIA,gross_premium,XOF,15386.143,32.6497,471.2486,0.145821
+Côte d'Ivoire,2011,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,11935.478,25.3273,471.2486,0.113118
+Côte d'Ivoire,2011,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,10151.747,21.5422,471.2486,0.096212
+Côte d'Ivoire,2011,Non-life,insurer,AXA,gross_premium,XOF,6741.569,14.3058,471.2486,0.063893
+Côte d'Ivoire,2011,Non-life,insurer,La Loyale,gross_premium,XOF,6600.609,14.0066,471.2486,0.062557
+Côte d'Ivoire,2011,Non-life,insurer,SIDAM,gross_premium,XOF,4418.631,9.3764,471.2486,0.041877
+Côte d'Ivoire,2011,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,4218.75,8.9523,471.2486,0.039983
+Côte d'Ivoire,2011,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,3870.009,8.2122,471.2486,0.036678
+Côte d'Ivoire,2011,Non-life,insurer,MATCA,gross_premium,XOF,2890.676,6.1341,471.2486,0.027396
+Côte d'Ivoire,2011,Non-life,insurer,CEA (Compagnie Euro-Africaine),gross_premium,XOF,2231.08,4.7344,471.2486,0.021145
+Côte d'Ivoire,2011,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,2012.9,4.2714,471.2486,0.019077
+Côte d'Ivoire,2011,Non-life,insurer,Federale d'Assurances,gross_premium,XOF,1858.461,3.9437,471.2486,0.017613
+Côte d'Ivoire,2011,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,1819.966,3.862,471.2486,0.017249
+Côte d'Ivoire,2011,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,1365.781,2.8982,471.2486,0.012944
+Côte d'Ivoire,2011,Non-life,insurer,Atlas,gross_premium,XOF,1309.597,2.779,471.2486,0.012412
+Côte d'Ivoire,2011,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,28881.741,61.2877,471.2486,
+Côte d'Ivoire,2011,Life,class,Individual savings and capitalisation,gross_premium,XOF,20246.47,42.9635,471.2486,
+Côte d'Ivoire,2011,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,19484.224,41.346,471.2486,
+Côte d'Ivoire,2011,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,5706.553,12.1094,471.2486,
+Côte d'Ivoire,2011,Life,class,Other and inward reinsurance,gross_premium,XOF,653.506,1.3868,471.2486,
+Côte d'Ivoire,2011,Life,class,Not split by class,gross_premium,XOF,5101.388,10.8253,471.2486,
+Côte d'Ivoire,2011,Life,total,Total,gross_premium,XOF,80073.882,169.9186,471.2486,
+Côte d'Ivoire,2011,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,18014.167,38.2265,471.2486,0.224969
+Côte d'Ivoire,2011,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,14566.269,30.9099,471.2486,0.18191
+Côte d'Ivoire,2011,Life,insurer,NSIA Vie,gross_premium,XOF,14101.56,29.9238,471.2486,0.176107
+Côte d'Ivoire,2011,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,11891.529,25.2341,471.2486,0.148507
+Côte d'Ivoire,2011,Life,insurer,LMAI Vie (Millenium),gross_premium,XOF,7941.777,16.8526,471.2486,0.099181
+Côte d'Ivoire,2011,Life,insurer,La Loyale Vie,gross_premium,XOF,5047.47,10.7108,471.2486,0.063035
+Côte d'Ivoire,2011,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,2560.218,5.4328,471.2486,0.031973
+Côte d'Ivoire,2011,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,849.503,1.8027,471.2486,0.010609
+Côte d'Ivoire,2012,Non-life,class,Motor,gross_premium,XOF,35921.482,70.3575,510.5563,
+Côte d'Ivoire,2012,Non-life,class,Accident and health,gross_premium,XOF,31793.772,62.2728,510.5563,
+Côte d'Ivoire,2012,Non-life,class,Fire and other property damage,gross_premium,XOF,21388.143,41.8918,510.5563,
+Côte d'Ivoire,2012,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,11338.195,22.2075,510.5563,
+Côte d'Ivoire,2012,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,6797.441,13.3138,510.5563,
+Côte d'Ivoire,2012,Non-life,class,Liability,gross_premium,XOF,3481.766,6.8196,510.5563,
+Côte d'Ivoire,2012,Non-life,class,Not split by class,gross_premium,XOF,5582.82,10.9348,510.5563,
+Côte d'Ivoire,2012,Non-life,total,Total,gross_premium,XOF,116303.619,227.7978,510.5563,
+Côte d'Ivoire,2012,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,28160.26,55.156,510.5563,0.242127
+Côte d'Ivoire,2012,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,14192.055,27.7972,510.5563,0.122026
+Côte d'Ivoire,2012,Non-life,insurer,NSIA,gross_premium,XOF,13588.369,26.6148,510.5563,0.116835
+Côte d'Ivoire,2012,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,10034.863,19.6548,510.5563,0.086282
+Côte d'Ivoire,2012,Non-life,insurer,AXA,gross_premium,XOF,8037.774,15.7432,510.5563,0.06911
+Côte d'Ivoire,2012,Non-life,insurer,La Loyale,gross_premium,XOF,6420.082,12.5747,510.5563,0.055201
+Côte d'Ivoire,2012,Non-life,insurer,SIDAM,gross_premium,XOF,4708.476,9.2222,510.5563,0.040484
+Côte d'Ivoire,2012,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,4165.419,8.1586,510.5563,0.035815
+Côte d'Ivoire,2012,Non-life,insurer,MATCA,gross_premium,XOF,3654.943,7.1587,510.5563,0.031426
+Côte d'Ivoire,2012,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,3297.327,6.4583,510.5563,0.028351
+Côte d'Ivoire,2012,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,2884.921,5.6505,510.5563,0.024805
+Côte d'Ivoire,2012,Non-life,insurer,Federale d'Assurances,gross_premium,XOF,2764.64,5.415,510.5563,0.023771
+Côte d'Ivoire,2012,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,2362.004,4.6263,510.5563,0.020309
+Côte d'Ivoire,2012,Non-life,insurer,Serenity,gross_premium,XOF,2236.491,4.3805,510.5563,0.01923
+Côte d'Ivoire,2012,Non-life,insurer,Atlas,gross_premium,XOF,2206.733,4.3222,510.5563,0.018974
+Côte d'Ivoire,2012,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,2006.443,3.9299,510.5563,0.017252
+Côte d'Ivoire,2012,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,31909.452,62.4994,510.5563,
+Côte d'Ivoire,2012,Life,class,Individual savings and capitalisation,gross_premium,XOF,21553.503,42.2157,510.5563,
+Côte d'Ivoire,2012,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,17601.849,34.4758,510.5563,
+Côte d'Ivoire,2012,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,14806.665,29.001,510.5563,
+Côte d'Ivoire,2012,Life,class,Other and inward reinsurance,gross_premium,XOF,682.519,1.3368,510.5563,
+Côte d'Ivoire,2012,Life,class,Not split by class,gross_premium,XOF,6906.551,13.5275,510.5563,
+Côte d'Ivoire,2012,Life,total,Total,gross_premium,XOF,93460.539,183.0563,510.5563,
+Côte d'Ivoire,2012,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,22059.631,43.207,510.5563,0.236031
+Côte d'Ivoire,2012,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,15933.028,31.2072,510.5563,0.170479
+Côte d'Ivoire,2012,Life,insurer,NSIA Vie,gross_premium,XOF,15807.642,30.9616,510.5563,0.169137
+Côte d'Ivoire,2012,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,13026.436,25.5142,510.5563,0.139379
+Côte d'Ivoire,2012,Life,insurer,LMAI Vie (Millenium),gross_premium,XOF,10476.887,20.5205,510.5563,0.1121
+Côte d'Ivoire,2012,Life,insurer,La Loyale Vie,gross_premium,XOF,6582.856,12.8935,510.5563,0.070435
+Côte d'Ivoire,2012,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,1602.24,3.1382,510.5563,0.017143
+Côte d'Ivoire,2012,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,1065.267,2.0865,510.5563,0.011398
+Côte d'Ivoire,2013,Non-life,class,Motor,gross_premium,XOF,38759.144,78.4758,493.8996,
+Côte d'Ivoire,2013,Non-life,class,Accident and health,gross_premium,XOF,34131.552,69.1063,493.8996,
+Côte d'Ivoire,2013,Non-life,class,Fire and other property damage,gross_premium,XOF,23527.686,47.6366,493.8996,
+Côte d'Ivoire,2013,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,13893.553,28.1303,493.8996,
+Côte d'Ivoire,2013,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,8738.763,17.6934,493.8996,
+Côte d'Ivoire,2013,Non-life,class,Liability,gross_premium,XOF,3833.309,7.7613,493.8996,
+Côte d'Ivoire,2013,Non-life,class,Not split by class,gross_premium,XOF,11492.742,23.2694,493.8996,
+Côte d'Ivoire,2013,Non-life,total,Total,gross_premium,XOF,134376.749,272.073,493.8996,
+Côte d'Ivoire,2013,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,33764.696,68.3635,493.8996,0.251269
+Côte d'Ivoire,2013,Non-life,insurer,NSIA,gross_premium,XOF,16732.857,33.8791,493.8996,0.124522
+Côte d'Ivoire,2013,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,15705.69,31.7994,493.8996,0.116878
+Côte d'Ivoire,2013,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,10173.896,20.5991,493.8996,0.075712
+Côte d'Ivoire,2013,Non-life,insurer,AXA,gross_premium,XOF,9896.158,20.0368,493.8996,0.073645
+Côte d'Ivoire,2013,Non-life,insurer,La Loyale,gross_premium,XOF,6187.783,12.5284,493.8996,0.046048
+Côte d'Ivoire,2013,Non-life,insurer,SIDAM,gross_premium,XOF,5056.518,10.2379,493.8996,0.037629
+Côte d'Ivoire,2013,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,4297.285,8.7007,493.8996,0.031979
+Côte d'Ivoire,2013,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,4286.34,8.6786,493.8996,0.031898
+Côte d'Ivoire,2013,Non-life,insurer,MATCA,gross_premium,XOF,3858.394,7.8121,493.8996,0.028713
+Côte d'Ivoire,2013,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,3524.374,7.1358,493.8996,0.026228
+Côte d'Ivoire,2013,Non-life,insurer,AMSA,gross_premium,XOF,3221.45,6.5225,493.8996,0.023973
+Côte d'Ivoire,2013,Non-life,insurer,Serenity,gross_premium,XOF,2596.029,5.2562,493.8996,0.019319
+Côte d'Ivoire,2013,Non-life,insurer,Atlas,gross_premium,XOF,2594.472,5.253,493.8996,0.019307
+Côte d'Ivoire,2013,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,2422.943,4.9057,493.8996,0.018031
+Côte d'Ivoire,2013,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,1786.575,3.6173,493.8996,0.013295
+Côte d'Ivoire,2013,Life,class,Individual savings and capitalisation,gross_premium,XOF,32968.575,66.7516,493.8996,
+Côte d'Ivoire,2013,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,28955.487,58.6263,493.8996,
+Côte d'Ivoire,2013,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,26877.518,54.419,493.8996,
+Côte d'Ivoire,2013,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,11641.625,23.5708,493.8996,
+Côte d'Ivoire,2013,Life,class,Other and inward reinsurance,gross_premium,XOF,684.773,1.3865,493.8996,
+Côte d'Ivoire,2013,Life,class,Not split by class,gross_premium,XOF,3419.89,6.9243,493.8996,
+Côte d'Ivoire,2013,Life,total,Total,gross_premium,XOF,104547.868,211.6784,493.8996,
+Côte d'Ivoire,2013,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,20867.109,42.2497,493.8996,0.199594
+Côte d'Ivoire,2013,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,19243.951,38.9633,493.8996,0.184068
+Côte d'Ivoire,2013,Life,insurer,NSIA Vie,gross_premium,XOF,18385.617,37.2254,493.8996,0.175858
+Côte d'Ivoire,2013,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,14550.52,29.4605,493.8996,0.139176
+Côte d'Ivoire,2013,Life,insurer,LMAI Vie (Millenium),gross_premium,XOF,12443.381,25.1942,493.8996,0.119021
+Côte d'Ivoire,2013,Life,insurer,La Loyale Vie,gross_premium,XOF,7777.539,15.7472,493.8996,0.074392
+Côte d'Ivoire,2013,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,4370.099,8.8482,493.8996,0.0418
+Côte d'Ivoire,2013,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,2364.993,4.7884,493.8996,0.022621
+Côte d'Ivoire,2013,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,1124.768,2.2773,493.8996,0.010758
+Côte d'Ivoire,2014,Non-life,class,Motor,gross_premium,XOF,42711.931,86.5039,493.7573,
+Côte d'Ivoire,2014,Non-life,class,Accident and health,gross_premium,XOF,36178.898,73.2726,493.7573,
+Côte d'Ivoire,2014,Non-life,class,Fire and other property damage,gross_premium,XOF,22543.835,45.6577,493.7573,
+Côte d'Ivoire,2014,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,15817.714,32.0354,493.7573,
+Côte d'Ivoire,2014,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,10184.083,20.6257,493.7573,
+Côte d'Ivoire,2014,Non-life,class,Liability,gross_premium,XOF,4465.929,9.0448,493.7573,
+Côte d'Ivoire,2014,Non-life,class,Not split by class,gross_premium,XOF,7835.926,15.87,493.7573,
+Côte d'Ivoire,2014,Non-life,total,Total,gross_premium,XOF,139738.316,283.0101,493.7573,
+Côte d'Ivoire,2014,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,39602.268,80.2059,493.7573,0.283403
+Côte d'Ivoire,2014,Non-life,insurer,NSIA,gross_premium,XOF,19200.378,38.8863,493.7573,0.137402
+Côte d'Ivoire,2014,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,17068.781,34.5692,493.7573,0.122148
+Côte d'Ivoire,2014,Non-life,insurer,AXA,gross_premium,XOF,12727.424,25.7767,493.7573,0.09108
+Côte d'Ivoire,2014,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,8607.488,17.4326,493.7573,0.061597
+Côte d'Ivoire,2014,Non-life,insurer,SIDAM,gross_premium,XOF,6126.39,12.4077,493.7573,0.043842
+Côte d'Ivoire,2014,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,6083.475,12.3208,493.7573,0.043535
+Côte d'Ivoire,2014,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,4764.036,9.6485,493.7573,0.034093
+Côte d'Ivoire,2014,Non-life,insurer,Serenity,gross_premium,XOF,4289.767,8.688,493.7573,0.030699
+Côte d'Ivoire,2014,Non-life,insurer,MATCA,gross_premium,XOF,4216.499,8.5396,493.7573,0.030174
+Côte d'Ivoire,2014,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,2925.41,5.9248,493.7573,0.020935
+Côte d'Ivoire,2014,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,2512.36,5.0882,493.7573,0.017979
+Côte d'Ivoire,2014,Non-life,insurer,Atlas,gross_premium,XOF,2379.456,4.8191,493.7573,0.017028
+Côte d'Ivoire,2014,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,1398.657,2.8327,493.7573,0.010009
+Côte d'Ivoire,2014,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,30095.615,60.9522,493.7573,
+Côte d'Ivoire,2014,Life,class,Individual savings and capitalisation,gross_premium,XOF,29727.692,60.2071,493.7573,
+Côte d'Ivoire,2014,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,27046.388,54.7767,493.7573,
+Côte d'Ivoire,2014,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,11096.324,22.4732,493.7573,
+Côte d'Ivoire,2014,Life,class,Other and inward reinsurance,gross_premium,XOF,763.409,1.5461,493.7573,
+Côte d'Ivoire,2014,Life,class,Not split by class,gross_premium,XOF,12616.77,25.5526,493.7573,
+Côte d'Ivoire,2014,Life,total,Total,gross_premium,XOF,111346.198,225.508,493.7573,
+Côte d'Ivoire,2014,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,24631.181,49.8852,493.7573,0.221213
+Côte d'Ivoire,2014,Life,insurer,NSIA Vie,gross_premium,XOF,19482.854,39.4584,493.7573,0.174975
+Côte d'Ivoire,2014,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,16055.191,32.5164,493.7573,0.144192
+Côte d'Ivoire,2014,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,15617.268,31.6294,493.7573,0.140259
+Côte d'Ivoire,2014,Life,insurer,LMAI Vie (Millenium),gross_premium,XOF,14132.347,28.6221,493.7573,0.126923
+Côte d'Ivoire,2014,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,5038.229,10.2039,493.7573,0.045248
+Côte d'Ivoire,2014,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,2635.134,5.3369,493.7573,0.023666
+Côte d'Ivoire,2014,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,1137.224,2.3032,493.7573,0.010213
+Côte d'Ivoire,2015,Non-life,class,Motor,gross_premium,XOF,52406.129,88.6419,591.2117,
+Côte d'Ivoire,2015,Non-life,class,Accident and health,gross_premium,XOF,43943.463,74.3278,591.2117,
+Côte d'Ivoire,2015,Non-life,class,Fire and other property damage,gross_premium,XOF,30569.867,51.7071,591.2117,
+Côte d'Ivoire,2015,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,18017.062,30.4748,591.2117,
+Côte d'Ivoire,2015,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,9097.544,15.388,591.2117,
+Côte d'Ivoire,2015,Non-life,class,Liability,gross_premium,XOF,5176.484,8.7557,591.2117,
+Côte d'Ivoire,2015,Non-life,class,Not split by class,gross_premium,XOF,2673.563,4.5222,591.2117,
+Côte d'Ivoire,2015,Non-life,total,Total,gross_premium,XOF,161884.112,273.8175,591.2117,
+Côte d'Ivoire,2015,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,45102.521,76.2883,591.2117,0.27861
+Côte d'Ivoire,2015,Non-life,insurer,NSIA,gross_premium,XOF,19366.005,32.7565,591.2117,0.119629
+Côte d'Ivoire,2015,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,19339.769,32.7121,591.2117,0.119467
+Côte d'Ivoire,2015,Non-life,insurer,AXA,gross_premium,XOF,13838.664,23.4073,591.2117,0.085485
+Côte d'Ivoire,2015,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,11110.68,18.7931,591.2117,0.068634
+Côte d'Ivoire,2015,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,8246.582,13.9486,591.2117,0.050941
+Côte d'Ivoire,2015,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,6609.472,11.1795,591.2117,0.040828
+Côte d'Ivoire,2015,Non-life,insurer,SIDAM,gross_premium,XOF,6370.876,10.776,591.2117,0.039355
+Côte d'Ivoire,2015,Non-life,insurer,Serenity,gross_premium,XOF,5057.034,8.5537,591.2117,0.031239
+Côte d'Ivoire,2015,Non-life,insurer,MATCA,gross_premium,XOF,4596.601,7.7749,591.2117,0.028394
+Côte d'Ivoire,2015,Non-life,insurer,La Loyale,gross_premium,XOF,4186.78,7.0817,591.2117,0.025863
+Côte d'Ivoire,2015,Non-life,insurer,TSA (formerly SONAR-CI),gross_premium,XOF,3870.128,6.5461,591.2117,0.023907
+Côte d'Ivoire,2015,Non-life,insurer,AMSA,gross_premium,XOF,3700.834,6.2597,591.2117,0.022861
+Côte d'Ivoire,2015,Non-life,insurer,Atlas,gross_premium,XOF,3412.219,5.7716,591.2117,0.021078
+Côte d'Ivoire,2015,Non-life,insurer,Solidarite Africaine,gross_premium,XOF,2516.065,4.2558,591.2117,0.015542
+Côte d'Ivoire,2015,Non-life,insurer,3A (Alliance Africaine d'Assurances),gross_premium,XOF,1886.316,3.1906,591.2117,0.011652
+Côte d'Ivoire,2015,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,38138.78,64.5095,591.2117,
+Côte d'Ivoire,2015,Life,class,Individual savings and capitalisation,gross_premium,XOF,35451.985,59.965,591.2117,
+Côte d'Ivoire,2015,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,27959.913,47.2926,591.2117,
+Côte d'Ivoire,2015,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,14103.099,23.8546,591.2117,
+Côte d'Ivoire,2015,Life,class,Other and inward reinsurance,gross_premium,XOF,518.992,0.8778,591.2117,
+Côte d'Ivoire,2015,Life,class,Not split by class,gross_premium,XOF,3703.942,6.265,591.2117,
+Côte d'Ivoire,2015,Life,total,Total,gross_premium,XOF,119876.711,202.7644,591.2117,
+Côte d'Ivoire,2015,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,39446.96,66.7222,591.2117,0.329063
+Côte d'Ivoire,2015,Life,insurer,NSIA Vie,gross_premium,XOF,21548.2,36.4475,591.2117,0.179753
+Côte d'Ivoire,2015,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,18010.726,30.4641,591.2117,0.150244
+Côte d'Ivoire,2015,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,17114.461,28.9481,591.2117,0.142767
+Côte d'Ivoire,2015,Life,insurer,La Loyale Vie,gross_premium,XOF,9316.397,15.7581,591.2117,0.077716
+Côte d'Ivoire,2015,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,5928.111,10.0271,591.2117,0.049452
+Côte d'Ivoire,2015,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,3215.217,5.4384,591.2117,0.026821
+Côte d'Ivoire,2015,Life,insurer,3A Vie (Alliance Africaine d'Assurances Vie),gross_premium,XOF,1300.258,2.1993,591.2117,0.010847
+Côte d'Ivoire,2015,Life,insurer,CEA Vie (Compagnie Euro-Africaine),gross_premium,XOF,292.439,0.4946,591.2117,0.002439
+Côte d'Ivoire,2016,Non-life,class,Motor,gross_premium,XOF,52274.98,88.2121,592.6056,
+Côte d'Ivoire,2016,Non-life,class,Accident and health,gross_premium,XOF,43274.125,73.0235,592.6056,
+Côte d'Ivoire,2016,Non-life,class,Fire and other property damage,gross_premium,XOF,30440.608,51.3674,592.6056,
+Côte d'Ivoire,2016,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,16781.713,28.3185,592.6056,
+Côte d'Ivoire,2016,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,9441.471,15.9321,592.6056,
+Côte d'Ivoire,2016,Non-life,class,Liability,gross_premium,XOF,5890.871,9.9406,592.6056,
+Côte d'Ivoire,2016,Non-life,class,Not split by class,gross_premium,XOF,15439.429,26.0535,592.6056,
+Côte d'Ivoire,2016,Non-life,total,Total,gross_premium,XOF,173543.197,292.8477,592.6056,
+Côte d'Ivoire,2016,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,51182.443,86.3685,592.6056,0.294926
+Côte d'Ivoire,2016,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,19354.211,32.6595,592.6056,0.111524
+Côte d'Ivoire,2016,Non-life,insurer,NSIA,gross_premium,XOF,18011.39,30.3936,592.6056,0.103786
+Côte d'Ivoire,2016,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,15791.989,26.6484,592.6056,0.090997
+Côte d'Ivoire,2016,Non-life,insurer,AXA,gross_premium,XOF,15747.348,26.5731,592.6056,0.09074
+Côte d'Ivoire,2016,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,10150.115,17.1279,592.6056,0.058488
+Côte d'Ivoire,2016,Non-life,insurer,SIDAM,gross_premium,XOF,6741.362,11.3758,592.6056,0.038845
+Côte d'Ivoire,2016,Non-life,insurer,MATCA,gross_premium,XOF,5019.82,8.4708,592.6056,0.028925
+Côte d'Ivoire,2016,Non-life,insurer,Atlas,gross_premium,XOF,4771.205,8.0512,592.6056,0.027493
+Côte d'Ivoire,2016,Non-life,insurer,Serenity,gross_premium,XOF,4077.343,6.8804,592.6056,0.023495
+Côte d'Ivoire,2016,Non-life,insurer,SONAM Generale,gross_premium,XOF,3141.53,5.3012,592.6056,0.018102
+Côte d'Ivoire,2016,Non-life,insurer,2ACI (L'Africaine des Assurances),gross_premium,XOF,2817.97,4.7552,592.6056,0.016238
+Côte d'Ivoire,2016,Non-life,insurer,SAAR,gross_premium,XOF,1297.046,2.1887,592.6056,0.007474
+Côte d'Ivoire,2016,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,41842.249,70.6072,592.6056,
+Côte d'Ivoire,2016,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,41629.681,70.2485,592.6056,
+Côte d'Ivoire,2016,Life,class,Individual savings and capitalisation,gross_premium,XOF,25374.004,42.8177,592.6056,
+Côte d'Ivoire,2016,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,21163.999,35.7135,592.6056,
+Côte d'Ivoire,2016,Life,class,Other and inward reinsurance,gross_premium,XOF,265.096,0.4473,592.6056,
+Côte d'Ivoire,2016,Life,class,Not split by class,gross_premium,XOF,2690.131,4.5395,592.6056,
+Côte d'Ivoire,2016,Life,total,Total,gross_premium,XOF,132965.16,224.3738,592.6056,
+Côte d'Ivoire,2016,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,43678.317,73.7055,592.6056,0.328494
+Côte d'Ivoire,2016,Life,insurer,NSIA Vie,gross_premium,XOF,26097.995,44.0394,592.6056,0.196277
+Côte d'Ivoire,2016,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,20690.562,34.9146,592.6056,0.155609
+Côte d'Ivoire,2016,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,18725.34,31.5983,592.6056,0.140829
+Côte d'Ivoire,2016,Life,insurer,La Loyale Vie,gross_premium,XOF,9074.637,15.3131,592.6056,0.068248
+Côte d'Ivoire,2016,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,6701.831,11.3091,592.6056,0.050403
+Côte d'Ivoire,2016,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,4032.225,6.8042,592.6056,0.030325
+Côte d'Ivoire,2016,Life,insurer,Leadway Vie,gross_premium,XOF,770.449,1.3001,592.6056,0.005794
+Côte d'Ivoire,2016,Life,insurer,SAAR Vie,gross_premium,XOF,498.423,0.8411,592.6056,0.003749
+Côte d'Ivoire,2016,Life,insurer,AXA Vie,gross_premium,XOF,5.247,0.0089,592.6056,3.9e-05
+Côte d'Ivoire,2017,Non-life,class,Motor,gross_premium,XOF,55681.235,95.8936,580.6567,
+Côte d'Ivoire,2017,Non-life,class,Accident and health,gross_premium,XOF,49775.547,85.7228,580.6567,
+Côte d'Ivoire,2017,Non-life,class,Fire and other property damage,gross_premium,XOF,32151.89,55.3716,580.6567,
+Côte d'Ivoire,2017,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,16746.113,28.84,580.6567,
+Côte d'Ivoire,2017,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,8047.671,13.8596,580.6567,
+Côte d'Ivoire,2017,Non-life,class,Liability,gross_premium,XOF,5478.746,9.4354,580.6567,
+Côte d'Ivoire,2017,Non-life,class,Not split by class,gross_premium,XOF,9924.293,17.0915,580.6567,
+Côte d'Ivoire,2017,Non-life,total,Total,gross_premium,XOF,177805.495,306.2145,580.6567,
+Côte d'Ivoire,2017,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,52485.54,90.39,580.6567,0.295185
+Côte d'Ivoire,2017,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,18840.845,32.4475,580.6567,0.105963
+Côte d'Ivoire,2017,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,18086.3,31.148,580.6567,0.10172
+Côte d'Ivoire,2017,Non-life,insurer,AXA,gross_premium,XOF,17092.196,29.436,580.6567,0.096129
+Côte d'Ivoire,2017,Non-life,insurer,NSIA,gross_premium,XOF,16090.881,27.7115,580.6567,0.090497
+Côte d'Ivoire,2017,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,11451.224,19.7212,580.6567,0.064403
+Côte d'Ivoire,2017,Non-life,insurer,MATCA,gross_premium,XOF,5815.867,10.016,580.6567,0.032709
+Côte d'Ivoire,2017,Non-life,insurer,SIDAM,gross_premium,XOF,5016.521,8.6394,580.6567,0.028214
+Côte d'Ivoire,2017,Non-life,insurer,Atlas,gross_premium,XOF,4619.783,7.9561,580.6567,0.025982
+Côte d'Ivoire,2017,Non-life,insurer,SONAM Generale,gross_premium,XOF,4248.795,7.3172,580.6567,0.023896
+Côte d'Ivoire,2017,Non-life,insurer,Serenity,gross_premium,XOF,3776.868,6.5045,580.6567,0.021242
+Côte d'Ivoire,2017,Non-life,insurer,2ACI (L'Africaine des Assurances),gross_premium,XOF,3643.075,6.2741,580.6567,0.020489
+Côte d'Ivoire,2017,Non-life,insurer,STANE,gross_premium,XOF,3185.175,5.4855,580.6567,0.017914
+Côte d'Ivoire,2017,Non-life,insurer,SAAR,gross_premium,XOF,2702.658,4.6545,580.6567,0.0152
+Côte d'Ivoire,2017,Non-life,insurer,SIAM (Societe Internationale d'Assurances Multirisques),gross_premium,XOF,586.403,1.0099,580.6567,0.003298
+Côte d'Ivoire,2017,Non-life,insurer,COMAR,gross_premium,XOF,125.8,0.2167,580.6567,0.000708
+Côte d'Ivoire,2017,Non-life,insurer,AtlantaSanad (formerly Atlanta),gross_premium,XOF,113.267,0.1951,580.6567,0.000637
+Côte d'Ivoire,2017,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,50187.436,86.4322,580.6567,
+Côte d'Ivoire,2017,Life,class,Individual savings and capitalisation,gross_premium,XOF,44410.687,76.4836,580.6567,
+Côte d'Ivoire,2017,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,31421.153,54.1131,580.6567,
+Côte d'Ivoire,2017,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,18423.236,31.7283,580.6567,
+Côte d'Ivoire,2017,Life,class,Other and inward reinsurance,gross_premium,XOF,670.11,1.1541,580.6567,
+Côte d'Ivoire,2017,Life,class,Not split by class,gross_premium,XOF,2204.23,3.7961,580.6567,
+Côte d'Ivoire,2017,Life,total,Total,gross_premium,XOF,147316.852,253.7073,580.6567,
+Côte d'Ivoire,2017,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,48742.936,83.9445,580.6567,0.330871
+Côte d'Ivoire,2017,Life,insurer,NSIA Vie,gross_premium,XOF,28853.11,49.6905,580.6567,0.195857
+Côte d'Ivoire,2017,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,23510.881,40.4902,580.6567,0.159594
+Côte d'Ivoire,2017,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,20857.324,35.9202,580.6567,0.141581
+Côte d'Ivoire,2017,Life,insurer,La Loyale Vie,gross_premium,XOF,9016.269,15.5277,580.6567,0.061203
+Côte d'Ivoire,2017,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,7275.43,12.5297,580.6567,0.049386
+Côte d'Ivoire,2017,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,4970.173,8.5596,580.6567,0.033738
+Côte d'Ivoire,2017,Life,insurer,Leadway Vie,gross_premium,XOF,1249.381,2.1517,580.6567,0.008481
+Côte d'Ivoire,2017,Life,insurer,SAAR Vie,gross_premium,XOF,594.635,1.0241,580.6567,0.004036
+Côte d'Ivoire,2017,Life,insurer,AXA Vie,gross_premium,XOF,42.481,0.0732,580.6567,0.000288
+Côte d'Ivoire,2018,Non-life,class,Accident and health,gross_premium,XOF,53017.813,95.4508,555.4465,
+Côte d'Ivoire,2018,Non-life,class,Motor,gross_premium,XOF,51597.139,92.8931,555.4465,
+Côte d'Ivoire,2018,Non-life,class,Fire and other property damage,gross_premium,XOF,30087.641,54.1684,555.4465,
+Côte d'Ivoire,2018,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,19266.088,34.6858,555.4465,
+Côte d'Ivoire,2018,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,8218.911,14.7969,555.4465,
+Côte d'Ivoire,2018,Non-life,class,Liability,gross_premium,XOF,6330.15,11.3965,555.4465,
+Côte d'Ivoire,2018,Non-life,class,Not split by class,gross_premium,XOF,37843.791,68.1322,555.4465,
+Côte d'Ivoire,2018,Non-life,total,Total,gross_premium,XOF,206361.533,371.5237,555.4465,
+Côte d'Ivoire,2018,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,52017.416,93.6497,555.4465,0.252069
+Côte d'Ivoire,2018,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,22521.867,40.5473,555.4465,0.109138
+Côte d'Ivoire,2018,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,21539.616,38.7789,555.4465,0.104378
+Côte d'Ivoire,2018,Non-life,insurer,AXA,gross_premium,XOF,19203.56,34.5732,555.4465,0.093058
+Côte d'Ivoire,2018,Non-life,insurer,NSIA,gross_premium,XOF,17370.315,31.2727,555.4465,0.084174
+Côte d'Ivoire,2018,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,13014.906,23.4314,555.4465,0.063068
+Côte d'Ivoire,2018,Non-life,insurer,SIAM (Societe Internationale d'Assurances Multirisques),gross_premium,XOF,7409.609,13.3399,555.4465,0.035906
+Côte d'Ivoire,2018,Non-life,insurer,SONAM Generale,gross_premium,XOF,4805.45,8.6515,555.4465,0.023287
+Côte d'Ivoire,2018,Non-life,insurer,2ACI (L'Africaine des Assurances),gross_premium,XOF,4433.935,7.9826,555.4465,0.021486
+Côte d'Ivoire,2018,Non-life,insurer,SAAR,gross_premium,XOF,3442.03,6.1969,555.4465,0.01668
+Côte d'Ivoire,2018,Non-life,insurer,COMAR,gross_premium,XOF,1630.302,2.9351,555.4465,0.0079
+Côte d'Ivoire,2018,Non-life,insurer,AtlantaSanad (formerly Atlanta),gross_premium,XOF,1128.733,2.0321,555.4465,0.00547
+Côte d'Ivoire,2018,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,43516.847,78.3457,555.4465,
+Côte d'Ivoire,2018,Life,class,Individual savings and capitalisation,gross_premium,XOF,29130.873,52.4459,555.4465,
+Côte d'Ivoire,2018,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,24365.122,43.8658,555.4465,
+Côte d'Ivoire,2018,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,17198.115,30.9627,555.4465,
+Côte d'Ivoire,2018,Life,class,Other and inward reinsurance,gross_premium,XOF,658.698,1.1859,555.4465,
+Côte d'Ivoire,2018,Life,class,Not split by class,gross_premium,XOF,40232.239,72.4322,555.4465,
+Côte d'Ivoire,2018,Life,total,Total,gross_premium,XOF,155101.894,279.2382,555.4465,
+Côte d'Ivoire,2018,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,48904.209,88.0449,555.4465,0.315304
+Côte d'Ivoire,2018,Life,insurer,NSIA Vie,gross_premium,XOF,27321.431,49.1882,555.4465,0.176151
+Côte d'Ivoire,2018,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,23420.102,42.1645,555.4465,0.150998
+Côte d'Ivoire,2018,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,8301.592,14.9458,555.4465,0.053523
+Côte d'Ivoire,2018,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,5877.289,10.5812,555.4465,0.037893
+Côte d'Ivoire,2018,Life,insurer,SAAR Vie,gross_premium,XOF,1006.208,1.8115,555.4465,0.006487
+Côte d'Ivoire,2018,Life,insurer,AXA Vie,gross_premium,XOF,38.824,0.0699,555.4465,0.00025
+Côte d'Ivoire,2019,Non-life,total,Total,gross_premium,XOF,220100.0,375.6543,585.911,
+Côte d'Ivoire,2019,Life,total,Total,gross_premium,XOF,168300.0,287.245,585.911,
+Côte d'Ivoire,2020,Non-life,class,Motor,gross_premium,XOF,72669.472,126.253,575.586,
+Côte d'Ivoire,2020,Non-life,class,Accident and health,gross_premium,XOF,70650.396,122.7452,575.586,
+Côte d'Ivoire,2020,Non-life,class,Fire and other property damage,gross_premium,XOF,38032.274,66.0757,575.586,
+Côte d'Ivoire,2020,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,21198.212,36.8289,575.586,
+Côte d'Ivoire,2020,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,12184.566,21.169,575.586,
+Côte d'Ivoire,2020,Non-life,class,Liability,gross_premium,XOF,7871.352,13.6754,575.586,
+Côte d'Ivoire,2020,Non-life,class,"Bonds, guarantees and credit",gross_premium,XOF,245.912,0.4272,575.586,
+Côte d'Ivoire,2020,Non-life,class,Not split by class,gross_premium,XOF,10913.731,18.9611,575.586,
+Côte d'Ivoire,2020,Non-life,total,Total,gross_premium,XOF,233765.915,406.1355,575.586,
+Côte d'Ivoire,2020,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,52545.009,91.2896,575.586,0.224776
+Côte d'Ivoire,2020,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,27047.924,46.992,575.586,0.115705
+Côte d'Ivoire,2020,Non-life,insurer,AXA,gross_premium,XOF,22387.938,38.8959,575.586,0.095771
+Côte d'Ivoire,2020,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,21794.847,37.8655,575.586,0.093234
+Côte d'Ivoire,2020,Non-life,insurer,NSIA,gross_premium,XOF,21648.134,37.6106,575.586,0.092606
+Côte d'Ivoire,2020,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,18083.561,31.4177,575.586,0.077358
+Côte d'Ivoire,2020,Non-life,insurer,SIAM (Societe Internationale d'Assurances Multirisques),gross_premium,XOF,12430.736,21.5967,575.586,0.053176
+Côte d'Ivoire,2020,Non-life,insurer,MATCA,gross_premium,XOF,6628.682,11.5164,575.586,0.028356
+Côte d'Ivoire,2020,Non-life,insurer,Serenity,gross_premium,XOF,6256.109,10.8691,575.586,0.026762
+Côte d'Ivoire,2020,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,5855.099,10.1724,575.586,0.025047
+Côte d'Ivoire,2020,Non-life,insurer,COMAR,gross_premium,XOF,4661.903,8.0994,575.586,0.019943
+Côte d'Ivoire,2020,Non-life,insurer,2ACI (L'Africaine des Assurances),gross_premium,XOF,4482.523,7.7878,575.586,0.019175
+Côte d'Ivoire,2020,Non-life,insurer,Wafa,gross_premium,XOF,4035.261,7.0107,575.586,0.017262
+Côte d'Ivoire,2020,Non-life,insurer,SONAM Generale,gross_premium,XOF,3404.787,5.9153,575.586,0.014565
+Côte d'Ivoire,2020,Non-life,insurer,SAAR,gross_premium,XOF,3013.78,5.236,575.586,0.012892
+Côte d'Ivoire,2020,Non-life,insurer,Activa,gross_premium,XOF,2505.311,4.3526,575.586,0.010717
+Côte d'Ivoire,2020,Non-life,insurer,AtlantaSanad (formerly Atlanta),gross_premium,XOF,2437.921,4.2355,575.586,0.010429
+Côte d'Ivoire,2020,Non-life,insurer,La Loyale,gross_premium,XOF,2234.497,3.8821,575.586,0.009559
+Côte d'Ivoire,2020,Non-life,insurer,SMABTP,gross_premium,XOF,1398.158,2.4291,575.586,0.005981
+Côte d'Ivoire,2020,Life,class,Individual savings and capitalisation,gross_premium,XOF,61698.081,107.1918,575.586,
+Côte d'Ivoire,2020,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,47998.733,83.3911,575.586,
+Côte d'Ivoire,2020,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,39814.069,69.1714,575.586,
+Côte d'Ivoire,2020,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,23666.449,41.1171,575.586,
+Côte d'Ivoire,2020,Life,class,Other and inward reinsurance,gross_premium,XOF,667.054,1.1589,575.586,
+Côte d'Ivoire,2020,Life,class,Not split by class,gross_premium,XOF,8586.424,14.9177,575.586,
+Côte d'Ivoire,2020,Life,total,Total,gross_premium,XOF,182430.81,316.948,575.586,
+Côte d'Ivoire,2020,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,55016.911,95.5842,575.586,0.301577
+Côte d'Ivoire,2020,Life,insurer,NSIA Vie,gross_premium,XOF,35057.426,60.9074,575.586,0.192168
+Côte d'Ivoire,2020,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,27628.518,48.0007,575.586,0.151447
+Côte d'Ivoire,2020,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,26100.062,45.3452,575.586,0.143068
+Côte d'Ivoire,2020,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,11001.324,19.1133,575.586,0.060304
+Côte d'Ivoire,2020,Life,insurer,Wafa Vie,gross_premium,XOF,9950.08,17.2869,575.586,0.054542
+Côte d'Ivoire,2020,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,8467.384,14.7109,575.586,0.046414
+Côte d'Ivoire,2020,Life,insurer,SAAR Vie,gross_premium,XOF,622.68,1.0818,575.586,0.003413
+Côte d'Ivoire,2021,Non-life,class,Motor,gross_premium,XOF,82045.999,147.9557,554.5307,
+Côte d'Ivoire,2021,Non-life,class,Accident and health,gross_premium,XOF,78523.892,141.6042,554.5307,
+Côte d'Ivoire,2021,Non-life,class,Fire and other property damage,gross_premium,XOF,51647.771,93.1378,554.5307,
+Côte d'Ivoire,2021,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,24446.665,44.0853,554.5307,
+Côte d'Ivoire,2021,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,13544.202,24.4246,554.5307,
+Côte d'Ivoire,2021,Non-life,class,Liability,gross_premium,XOF,9424.938,16.9962,554.5307,
+Côte d'Ivoire,2021,Non-life,class,"Bonds, guarantees and credit",gross_premium,XOF,243.064,0.4383,554.5307,
+Côte d'Ivoire,2021,Non-life,class,Agriculture,gross_premium,XOF,0.144,0.0003,554.5307,
+Côte d'Ivoire,2021,Non-life,total,Total,gross_premium,XOF,259318.317,467.6356,554.5307,
+Côte d'Ivoire,2021,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,56660.478,102.1774,554.5307,0.218498
+Côte d'Ivoire,2021,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,29550.742,53.2896,554.5307,0.113955
+Côte d'Ivoire,2021,Non-life,insurer,AXA,gross_premium,XOF,24313.127,43.8445,554.5307,0.093758
+Côte d'Ivoire,2021,Non-life,insurer,NSIA,gross_premium,XOF,24220.054,43.6767,554.5307,0.093399
+Côte d'Ivoire,2021,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,22612.809,40.7783,554.5307,0.087201
+Côte d'Ivoire,2021,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,19541.2,35.2392,554.5307,0.075356
+Côte d'Ivoire,2021,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,13630.02,24.5794,554.5307,0.052561
+Côte d'Ivoire,2021,Non-life,insurer,SIAM (Societe Internationale d'Assurances Multirisques),gross_premium,XOF,10727.253,19.3447,554.5307,0.041367
+Côte d'Ivoire,2021,Non-life,insurer,COMAR,gross_premium,XOF,9302.486,16.7754,554.5307,0.035873
+Côte d'Ivoire,2021,Non-life,insurer,AMSA,gross_premium,XOF,7729.934,13.9396,554.5307,0.029809
+Côte d'Ivoire,2021,Non-life,insurer,MATCA,gross_premium,XOF,6914.761,12.4696,554.5307,0.026665
+Côte d'Ivoire,2021,Non-life,insurer,Activa,gross_premium,XOF,5661.633,10.2098,554.5307,0.021833
+Côte d'Ivoire,2021,Non-life,insurer,Serenity,gross_premium,XOF,5506.573,9.9301,554.5307,0.021235
+Côte d'Ivoire,2021,Non-life,insurer,AtlantaSanad (formerly Atlanta),gross_premium,XOF,4730.079,8.5299,554.5307,0.01824
+Côte d'Ivoire,2021,Non-life,insurer,SONAM Generale,gross_premium,XOF,3713.116,6.696,554.5307,0.014319
+Côte d'Ivoire,2021,Non-life,insurer,2ACI (L'Africaine des Assurances),gross_premium,XOF,3596.27,6.4852,554.5307,0.013868
+Côte d'Ivoire,2021,Non-life,insurer,Wafa,gross_premium,XOF,3413.126,6.155,554.5307,0.013162
+Côte d'Ivoire,2021,Non-life,insurer,SAAR,gross_premium,XOF,3360.991,6.061,554.5307,0.012961
+Côte d'Ivoire,2021,Non-life,insurer,SMABTP,gross_premium,XOF,3329.854,6.0048,554.5307,0.012841
+Côte d'Ivoire,2021,Non-life,insurer,La Loyale,gross_premium,XOF,1362.032,2.4562,554.5307,0.005252
+Côte d'Ivoire,2021,Life,class,Individual savings and capitalisation,gross_premium,XOF,73885.216,133.2392,554.5307,
+Côte d'Ivoire,2021,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,53444.978,96.3788,554.5307,
+Côte d'Ivoire,2021,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,48650.302,87.7324,554.5307,
+Côte d'Ivoire,2021,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,29325.637,52.8837,554.5307,
+Côte d'Ivoire,2021,Life,class,Other and inward reinsurance,gross_premium,XOF,527.437,0.9511,554.5307,
+Côte d'Ivoire,2021,Life,total,Total,gross_premium,XOF,205811.616,371.1456,554.5307,
+Côte d'Ivoire,2021,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,60663.519,109.3961,554.5307,0.294753
+Côte d'Ivoire,2021,Life,insurer,NSIA Vie,gross_premium,XOF,41106.985,74.1293,554.5307,0.199731
+Côte d'Ivoire,2021,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,30408.267,54.836,554.5307,0.147748
+Côte d'Ivoire,2021,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,26802.515,48.3337,554.5307,0.130228
+Côte d'Ivoire,2021,Life,insurer,Wafa Vie,gross_premium,XOF,14237.867,25.6755,554.5307,0.069179
+Côte d'Ivoire,2021,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,12921.826,23.3023,554.5307,0.062785
+Côte d'Ivoire,2021,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,8571.007,15.4563,554.5307,0.041645
+Côte d'Ivoire,2021,Life,insurer,La Loyale Vie,gross_premium,XOF,8312.319,14.9898,554.5307,0.040388
+Côte d'Ivoire,2021,Life,insurer,Leadway Vie,gross_premium,XOF,2175.357,3.9229,554.5307,0.01057
+Côte d'Ivoire,2021,Life,insurer,SAAR Vie,gross_premium,XOF,633.909,1.1431,554.5307,0.00308
+Côte d'Ivoire,2022,Non-life,class,Accident and health,gross_premium,XOF,67089.159,107.5561,623.7597,
+Côte d'Ivoire,2022,Non-life,class,Motor,gross_premium,XOF,57103.64,91.5475,623.7597,
+Côte d'Ivoire,2022,Non-life,class,Fire and other property damage,gross_premium,XOF,44388.853,71.1634,623.7597,
+Côte d'Ivoire,2022,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,26231.162,42.0533,623.7597,
+Côte d'Ivoire,2022,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,15324.323,24.5677,623.7597,
+Côte d'Ivoire,2022,Non-life,class,Liability,gross_premium,XOF,6731.816,10.7923,623.7597,
+Côte d'Ivoire,2022,Non-life,class,Not split by class,gross_premium,XOF,86306.919,138.3657,623.7597,
+Côte d'Ivoire,2022,Non-life,total,Total,gross_premium,XOF,303175.872,486.0459,623.7597,
+Côte d'Ivoire,2022,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,59846.475,95.9448,623.7597,0.197399
+Côte d'Ivoire,2022,Non-life,insurer,Allianz (formerly AGF; to 2022),gross_premium,XOF,34103.642,54.6743,623.7597,0.112488
+Côte d'Ivoire,2022,Non-life,insurer,AXA,gross_premium,XOF,26045.977,41.7564,623.7597,0.08591
+Côte d'Ivoire,2022,Non-life,insurer,NSIA,gross_premium,XOF,25547.341,40.957,623.7597,0.084266
+Côte d'Ivoire,2022,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,23759.541,38.0909,623.7597,0.078369
+Côte d'Ivoire,2022,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,21666.548,34.7354,623.7597,0.071465
+Côte d'Ivoire,2022,Non-life,insurer,AMSA,gross_premium,XOF,10536.42,16.8918,623.7597,0.034753
+Côte d'Ivoire,2022,Non-life,insurer,COMAR,gross_premium,XOF,8496.481,13.6214,623.7597,0.028025
+Côte d'Ivoire,2022,Non-life,insurer,Serenity,gross_premium,XOF,6866.53,11.0083,623.7597,0.022649
+Côte d'Ivoire,2022,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,49754.671,79.7658,623.7597,
+Côte d'Ivoire,2022,Life,class,Individual savings and capitalisation,gross_premium,XOF,41233.112,66.1042,623.7597,
+Côte d'Ivoire,2022,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,36414.485,58.379,623.7597,
+Côte d'Ivoire,2022,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,24843.247,39.8282,623.7597,
+Côte d'Ivoire,2022,Life,class,Other and inward reinsurance,gross_premium,XOF,644.697,1.0336,623.7597,
+Côte d'Ivoire,2022,Life,class,Not split by class,gross_premium,XOF,71173.03,114.1033,623.7597,
+Côte d'Ivoire,2022,Life,total,Total,gross_premium,XOF,224063.242,359.214,623.7597,
+Côte d'Ivoire,2022,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,63953.867,102.5297,623.7597,0.285428
+Côte d'Ivoire,2022,Life,insurer,Allianz Vie (formerly AGF Vie; to 2022),gross_premium,XOF,33032.067,52.9564,623.7597,0.147423
+Côte d'Ivoire,2022,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,29001.305,46.4944,623.7597,0.129434
+Côte d'Ivoire,2022,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,15769.308,25.2811,623.7597,0.070379
+Côte d'Ivoire,2022,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,11133.665,17.8493,623.7597,0.04969
+Côte d'Ivoire,2023,Non-life,class,Accident and health,gross_premium,XOF,85146.694,140.3741,606.5698,
+Côte d'Ivoire,2023,Non-life,class,Motor,gross_premium,XOF,80734.939,133.1008,606.5698,
+Côte d'Ivoire,2023,Non-life,class,Fire and other property damage,gross_premium,XOF,56909.104,93.8212,606.5698,
+Côte d'Ivoire,2023,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,31522.14,51.9679,606.5698,
+Côte d'Ivoire,2023,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,20161.528,33.2386,606.5698,
+Côte d'Ivoire,2023,Non-life,class,Liability,gross_premium,XOF,9325.346,15.3739,606.5698,
+Côte d'Ivoire,2023,Non-life,class,Not split by class,gross_premium,XOF,61767.383,101.8306,606.5698,
+Côte d'Ivoire,2023,Non-life,total,Total,gross_premium,XOF,345567.134,569.7071,606.5698,
+Côte d'Ivoire,2023,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,104691.847,172.5965,606.5698,0.302957
+Côte d'Ivoire,2023,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,40338.266,66.5023,606.5698,0.116731
+Côte d'Ivoire,2023,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,29969.987,49.409,606.5698,0.086727
+Côte d'Ivoire,2023,Non-life,insurer,AXA,gross_premium,XOF,28156.203,46.4187,606.5698,0.081478
+Côte d'Ivoire,2023,Non-life,insurer,NSIA,gross_premium,XOF,24264.092,40.0021,606.5698,0.070215
+Côte d'Ivoire,2023,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,22179.025,36.5647,606.5698,0.064182
+Côte d'Ivoire,2023,Non-life,insurer,AMSA,gross_premium,XOF,13452.813,22.1785,606.5698,0.03893
+Côte d'Ivoire,2023,Non-life,insurer,Serenity,gross_premium,XOF,9053.51,14.9258,606.5698,0.026199
+Côte d'Ivoire,2023,Non-life,insurer,COMAR,gross_premium,XOF,7748.58,12.7744,606.5698,0.022423
+Côte d'Ivoire,2023,Non-life,insurer,La Loyale,gross_premium,XOF,3009.299,4.9612,606.5698,0.008708
+Côte d'Ivoire,2023,Non-life,insurer,SONAM Generale,gross_premium,XOF,936.126,1.5433,606.5698,0.002709
+Côte d'Ivoire,2023,Life,class,Individual savings and capitalisation,gross_premium,XOF,69658.363,114.8398,606.5698,
+Côte d'Ivoire,2023,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,62942.019,103.7671,606.5698,
+Côte d'Ivoire,2023,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,50867.915,83.8616,606.5698,
+Côte d'Ivoire,2023,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,34131.996,56.2705,606.5698,
+Côte d'Ivoire,2023,Life,class,Other and inward reinsurance,gross_premium,XOF,686.051,1.131,606.5698,
+Côte d'Ivoire,2023,Life,class,Not split by class,gross_premium,XOF,33539.844,55.2943,606.5698,
+Côte d'Ivoire,2023,Life,total,Total,gross_premium,XOF,251826.188,415.1644,606.5698,
+Côte d'Ivoire,2023,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,74225.161,122.3687,606.5698,0.294748
+Côte d'Ivoire,2023,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,66854.736,110.2177,606.5698,0.26548
+Côte d'Ivoire,2023,Life,insurer,NSIA Vie,gross_premium,XOF,46042.606,75.9065,606.5698,0.182835
+Côte d'Ivoire,2023,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,18318.23,30.1997,606.5698,0.072742
+Côte d'Ivoire,2023,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,12845.61,21.1775,606.5698,0.05101
+Côte d'Ivoire,2024,Non-life,class,Accident and health,gross_premium,XOF,103459.328,170.6277,606.3453,
+Côte d'Ivoire,2024,Non-life,class,Motor,gross_premium,XOF,100399.559,165.5815,606.3453,
+Côte d'Ivoire,2024,Non-life,class,Fire and other property damage,gross_premium,XOF,72111.533,118.9282,606.3453,
+Côte d'Ivoire,2024,Non-life,class,"Transport (marine, aviation, other)",gross_premium,XOF,35169.764,58.0029,606.3453,
+Côte d'Ivoire,2024,Non-life,class,Other risks and inward reinsurance,gross_premium,XOF,18222.962,30.0538,606.3453,
+Côte d'Ivoire,2024,Non-life,class,Liability,gross_premium,XOF,12050.58,19.8741,606.3453,
+Côte d'Ivoire,2024,Non-life,class,Not split by class,gross_premium,XOF,13538.772,22.3285,606.3453,
+Côte d'Ivoire,2024,Non-life,total,Total,gross_premium,XOF,354952.498,585.3966,606.3453,
+Côte d'Ivoire,2024,Non-life,insurer,"SanlamAllianz (formerly Colina, Saham, Sanlam)",gross_premium,XOF,106541.746,175.7113,606.3453,0.300158
+Côte d'Ivoire,2024,Non-life,insurer,GNA (Generation Nouvelle d'Assurances),gross_premium,XOF,41236.88,68.0089,606.3453,0.116176
+Côte d'Ivoire,2024,Non-life,insurer,Sunu IARD (formerly LMAI IARD),gross_premium,XOF,30135.369,49.7,606.3453,0.0849
+Côte d'Ivoire,2024,Non-life,insurer,AXA,gross_premium,XOF,25939.197,42.7796,606.3453,0.073078
+Côte d'Ivoire,2024,Non-life,insurer,NSIA,gross_premium,XOF,25184.775,41.5354,606.3453,0.070953
+Côte d'Ivoire,2024,Non-life,insurer,Atlantique Assurances,gross_premium,XOF,20164.731,33.2562,606.3453,0.05681
+Côte d'Ivoire,2024,Non-life,insurer,AMSA,gross_premium,XOF,17502.657,28.8658,606.3453,0.04931
+Côte d'Ivoire,2024,Non-life,insurer,Serenity,gross_premium,XOF,11422.559,18.8384,606.3453,0.032181
+Côte d'Ivoire,2024,Non-life,insurer,SAAR,gross_premium,XOF,11284.371,18.6105,606.3453,0.031791
+Côte d'Ivoire,2024,Non-life,insurer,AtlantaSanad (formerly Atlanta),gross_premium,XOF,11033.529,18.1968,606.3453,0.031085
+Côte d'Ivoire,2024,Non-life,insurer,SIAM (Societe Internationale d'Assurances Multirisques),gross_premium,XOF,8003.677,13.1999,606.3453,0.022549
+Côte d'Ivoire,2024,Non-life,insurer,Activa,gross_premium,XOF,7902.8,13.0335,606.3453,0.022264
+Côte d'Ivoire,2024,Non-life,insurer,COMAR,gross_premium,XOF,7196.154,11.8681,606.3453,0.020274
+Côte d'Ivoire,2024,Non-life,insurer,Wafa,gross_premium,XOF,7011.903,11.5642,606.3453,0.019754
+Côte d'Ivoire,2024,Non-life,insurer,2ACI (L'Africaine des Assurances),gross_premium,XOF,3653.302,6.0251,606.3453,0.010292
+Côte d'Ivoire,2024,Non-life,insurer,Coris,gross_premium,XOF,3060.123,5.0468,606.3453,0.008621
+Côte d'Ivoire,2024,Non-life,insurer,La Loyale,gross_premium,XOF,2358.14,3.8891,606.3453,0.006644
+Côte d'Ivoire,2024,Non-life,insurer,SONAM Generale,gross_premium,XOF,1781.816,2.9386,606.3453,0.00502
+Côte d'Ivoire,2024,Life,class,Individual savings and capitalisation,gross_premium,XOF,86899.354,143.3166,606.3453,
+Côte d'Ivoire,2024,Life,class,"Individual life: death, endowment and riders",gross_premium,XOF,69096.466,113.9556,606.3453,
+Côte d'Ivoire,2024,Life,class,Group savings (retirement and end-of-service),gross_premium,XOF,53653.952,88.4875,606.3453,
+Côte d'Ivoire,2024,Life,class,"Group life: death, endowment and riders",gross_premium,XOF,31760.971,52.381,606.3453,
+Côte d'Ivoire,2024,Life,class,Other and inward reinsurance,gross_premium,XOF,466.542,0.7694,606.3453,
+Côte d'Ivoire,2024,Life,class,Not split by class,gross_premium,XOF,25112.046,41.4154,606.3453,
+Côte d'Ivoire,2024,Life,total,Total,gross_premium,XOF,266989.331,440.3256,606.3453,
+Côte d'Ivoire,2024,Life,insurer,Sunu Vie (formerly UA Vie),gross_premium,XOF,74662.453,123.1352,606.3453,0.279646
+Côte d'Ivoire,2024,Life,insurer,"SanlamAllianz Vie (formerly Colina, Saham, Sanlam)",gross_premium,XOF,65662.378,108.2921,606.3453,0.245936
+Côte d'Ivoire,2024,Life,insurer,NSIA Vie,gross_premium,XOF,52269.845,86.2047,606.3453,0.195775
+Côte d'Ivoire,2024,Life,insurer,Prudential Belife (formerly Belife),gross_premium,XOF,21273.121,35.0842,606.3453,0.079678
+Côte d'Ivoire,2024,Life,insurer,Atlantique Vie (formerly STAM Vie),gross_premium,XOF,13564.486,22.3709,606.3453,0.050805
+Côte d'Ivoire,2024,Life,insurer,Yako Africa Vie,gross_premium,XOF,12453.351,20.5384,606.3453,0.046644
+Côte d'Ivoire,2024,Life,insurer,SAAR Vie,gross_premium,XOF,1548.415,2.5537,606.3453,0.0058
+Côte d'Ivoire,2024,Life,insurer,SONAM Vie,gross_premium,XOF,443.234,0.731,606.3453,0.00166
