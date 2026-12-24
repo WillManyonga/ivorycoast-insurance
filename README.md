@@ -6,6 +6,8 @@ Côte d'Ivoire's life and non-life insurers, from the yearbooks of FANAF (the fe
 
 **Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
 
+**Registered companies:** the explorer's Registered companies page lists the insurers, reinsurers, brokers and other licensed firms by year. `reference/register.csv` holds the names as printed, with the source; `reference/register_counts.csv` holds the numbers the regulator (or insurers' federation) published; `data/processed/register.csv` is the joined table. The `basis` column says where a name comes from: `register` is a printed list for that year, `filings` or `returns` means the insurer reported figures for the year (used when no list is available, so a licensed company that did not report is missing), and `licence_date` means the year was worked out from the licence date on a later list (so companies that have since closed are missing). Individual agents are counted, not named. Rebuild with `python tools/register.py`.
+
 ## What is here
 
 13 FANAF yearbooks (figures for 2006 to 2024) and FANAF's market brochure for 2019 to 2023. Each insurer has a page with premium and claims by class, commission, expenses, reinsurance, profit and solvency margin. `tools/fanaf.py` reads the pages of any FANAF country, so Senegal, Cameroon, Gabon, Burkina Faso and others can be added from the same files.
